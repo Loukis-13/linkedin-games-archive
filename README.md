@@ -11,55 +11,54 @@ See [`AGENTS.md`](./AGENTS.md) for the full architecture, the CI pipeline, the
 local Telegram-posting cron, conventions, how to use, and how to add a new game.
 
 <!-- DAILY-GAMES-START -->
-## Today's games (2026-11-27)
+## Today's games (2026-11-28)
 
 ### zip
 ```
 +----+----+----+----+----+----+----+
-| ..   ..    8    7    6   ..   .. |
+| ..   ..   ..   ..    4   ..   .. |
 +                                  +
-| ..   11   ..   ..   ..    3   .. |
-+                                  +
-| ..   12   ..    2   ..    4   .. |
-+                                  +
-| ..   13   ..   ..   ..    5   .. |
-+                                  +
-| ..   ..    9   10    1   ..   .. |
-+                                  +
-| ..   .. | ..   ..   .. | ..   .. |
-+         +     ----     +         +
-| ..   .. | ..   ..   .. | ..   .. |
-+---- ----+---- ---- ----+---- ----+
+| .. | ..   .. | ..   ..    1   .. |
++    +         +                   +
+| ..   .. |  6   .. |  7   ..   .. |
++         +         +              +
+| .. | ..   ..   ..   ..   .. | .. |
++    +                        +    +
+| ..   ..    8 | ..    2 | ..   .. |
++              +         +         +
+| ..    5   ..   .. | ..   .. | .. |
++                   +         +    +
+| ..   ..    3   ..   ..   ..   .. |
++---- ---- ---- ---- ---- ---- ----+
 ```
 
 ### tango
 ```
 +---+---+---+---+---+---+
 | . | . | . | . | . = . |
-+---+---+---+---+-=-+-=-+
-| . | . | . | . | . = . |
 +---+---+---+---+---+---+
-| . | . | S | M | . | . |
+| . = . | . | . | . = . |
 +---+---+---+---+---+---+
-| . | . | S | S | . | . |
+| . = . | . | . | S | M |
 +---+---+---+---+---+---+
-| . = . | . | . | . | . |
-+-x-+-x-+---+---+---+---+
+| M | S | . | . | . x . |
++---+---+---+---+---+---+
+| . x . | . | . | . x . |
++---+---+---+---+---+---+
 | . = . | . | . | . | . |
 +---+---+---+---+---+---+
 ```
 
 ### queens
 ```
-🟫🟫🟫🟫🟫🟫🟫🟫🟫
-🟫🟫🟫🟫🟦🟫🟫🟫🟫
-🟫🟫🟫🟫🟦⬜⬜⬜⬜
-🟫🟪🟪🟦🟦🟦⬜⬜⬜
-🟫🟪🟦🟦🟥🟦🟦⬛⬜
-🟪🟪🟦🟥🟥🟥🟦⬛⬜
-🟪🟩🟦🟥🟧🟥🟦⬛⬛
-🟩🟩🟦🟧🟧🟧🟦🟨⬛
-🟩🟩🟩🟩🟨🟨🟨🟨⬛
+⬛⬛⬛⬛⬛🟧🟧⬛
+⬛⬛⬛⬛⬛🟧⬛⬛
+🟥🟥🟥⬛⬛🟧🟧⬛
+🟥🟨🟥🟨⬛⬛⬛⬛
+🟪🟨🟨🟨🟩🟩🟫⬛
+🟪🟪🟪🟦🟦🟩🟫⬛
+🟪🟪🟪🟦🟩🟩🟫🟫
+🟪🟪🟪🟦🟦🟫🟫🟫
 ```
 
 ### minisudoku
@@ -67,88 +66,88 @@ local Telegram-posting cron, conventions, how to use, and how to add a new game.
 ┏━━━━━━━━━━━┳━━━━━━━━━━━┓
 ┃   │   │ 1 ┃   │   │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │ 2 │   ┃   │ 3 │   ┃
+┃   │ 2 │   ┃   │   │ 1 ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃ 3 │   │   ┃ 4 │   │   ┃
+┃   │ 3 │   ┃   │   │ 2 ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │   │ 5 ┃   │   │ 6 ┃
+┃ 4 │   │   ┃   │ 3 │   ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃   │ 6 │   ┃   │ 2 │   ┃
+┃ 5 │   │   ┃   │ 2 │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │   │   ┃ 1 │   │   ┃
+┃   │   │   ┃ 3 │   │   ┃
 ┗━━━━━━━━━━━┻━━━━━━━━━━━┛
 ```
 
 ### patches
 ```
-+----+----+----+----+----+----+----+----+
-| |  | .. | .. | .. | .. | .. | .. | +8 |
-+----+----+----+----+----+----+----+----+
-| .. | .. | .. | =  | +2 | .. | .. | .. |
-+----+----+----+----+----+----+----+----+
-| .. | .. | -  | .. | .. | +6 | .. | .. |
-+----+----+----+----+----+----+----+----+
-| .. | .. | -  | .. | .. | +2 | .. | .. |
-+----+----+----+----+----+----+----+----+
-| .. | .. | .. | -  | +4 | .. | .. | .. |
-+----+----+----+----+----+----+----+----+
-| .. | .. | -  | .. | .. | +4 | .. | .. |
-+----+----+----+----+----+----+----+----+
-| .. | .. | |  | .. | .. | +4 | .. | .. |
-+----+----+----+----+----+----+----+----+
-| .. | .. | .. | |  | +2 | .. | .. | .. |
-+----+----+----+----+----+----+----+----+
++----+----+----+----+----+----+----+
+| .. | .. | .. | .. | -6 | .. | .. |
++----+----+----+----+----+----+----+
+| .. | .. | -6 | .. | .. | .. | .. |
++----+----+----+----+----+----+----+
+| .. | |6 | .. | .. | .. | .. | +7 |
++----+----+----+----+----+----+----+
+| .. | .. | .. | +3 | .. | .. | .. |
++----+----+----+----+----+----+----+
+| +3 | .. | .. | .. | .. | |6 | .. |
++----+----+----+----+----+----+----+
+| .. | .. | .. | .. | |6 | .. | .. |
++----+----+----+----+----+----+----+
+| .. | .. | -6 | .. | .. | .. | .. |
++----+----+----+----+----+----+----+
 ```
 
 ### wend
 ```
-+---+---+---+---+---+---+
-| # | U | N | T | A | # |
-+---+---+---+---+---+---+
-| M | O | E | C | I | N |
-+---+---+---+---+---+---+
-| # | M | O | I | N | # |
-+---+---+---+---+---+---+
-| M | E | R | Y | O | N |
-+---+---+---+---+---+---+
-| # | C | H | T | R | # |
-+---+---+---+---+---+---+
-| M | S | A | U | E | N |
-+---+---+---+---+---+---+
++---+---+---+---+---+---+---+
+| # | # | S | A | T | # | # |
++---+---+---+---+---+---+---+
+| # | A | F | N | F | I | # |
++---+---+---+---+---+---+---+
+| T | N | # | D | # | W | S |
++---+---+---+---+---+---+---+
+| A | H | S | I | E | T | A |
++---+---+---+---+---+---+---+
+| S | Y | # | L | # | C | T |
++---+---+---+---+---+---+---+
+| # | E | S | B | P | E | # |
++---+---+---+---+---+---+---+
+| # | # | T | A | S | # | # |
++---+---+---+---+---+---+---+
 
 Words:
-  NICE
-  CHASM
-  MEMORY
-  NEUTRON
-  MOUNTAIN
+  SAND
+  SWIFT
+  FANTASY
+  SPECTATE
+  ESTABLISH
 ```
 
 ### pinpoint
 ```
-  1. Try
-  2. Goal
-  3. Ace
-  4. Home run
-  5. Free throw (worth 1 if made)
+  1. Fin
+  2. Airlock
+  3. Ballast tanks
+  4. Periscope
+  5. Diving planes (to go underwater)
 
-  answer: Different ways to score points in sports!
+  answer: Parts of a submarine!
 ```
 
 ### crossclimb
 ```
 game      : crossclimb
-number    : 941
-date      : 2026-11-27
+number    : 942
+date      : 2026-11-28
 difficulty: None
 
 Ladder (word : clue, top -> bottom):
-  nerd : The top + bottom rows = Two words for someone who is very enthusiastic and knowledgeable about a particular subject.
-  need : Requirement
-  feed : Provide with sustenance
-  feel : Experience, as an emotion
-  peel : Outer part of some fruit
-  peek : Quick look (not to be confused with a mountain)
-  geek : The top + bottom rows = Two words for someone who is very enthusiastic and knowledgeable about a particular subject.
+  gold : The top + bottom rows = A two-word phrase for a sudden migration to a place where precious resources are found, such as California in the mid-1800s. Keep in mind: The first word may be at the bottom.
+  hold : Don't sell yet, as stocks
+  hole : Damage in an old sock, often
+  hose : Tube for spraying water
+  rose : Red flower, or a past-tense verb
+  ruse : Sly and deceptive tactic
+  rush : The top + bottom rows = A two-word phrase for a sudden migration to a place where precious resources are found, such as California in the mid-1800s. Keep in mind: The first word may be at the bottom.
 ```
 <!-- DAILY-GAMES-END -->
