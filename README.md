@@ -11,54 +11,57 @@ See [`AGENTS.md`](./AGENTS.md) for the full architecture, the CI pipeline, the
 local Telegram-posting cron, conventions, how to use, and how to add a new game.
 
 <!-- DAILY-GAMES-START -->
-## Today's games (2026-11-28)
+## Today's games (2026-11-29)
 
 ### zip
 ```
-+----+----+----+----+----+----+----+
-| ..   ..   ..   ..    4   ..   .. |
-+                                  +
-| .. | ..   .. | ..   ..    1   .. |
-+    +         +                   +
-| ..   .. |  6   .. |  7   ..   .. |
-+         +         +              +
-| .. | ..   ..   ..   ..   .. | .. |
-+    +                        +    +
-| ..   ..    8 | ..    2 | ..   .. |
-+              +         +         +
-| ..    5   ..   .. | ..   .. | .. |
-+                   +         +    +
-| ..   ..    3   ..   ..   ..   .. |
-+---- ---- ---- ---- ---- ---- ----+
++----+----+----+----+----+----+----+----+
+| ..    3 | ..   .. | ..   ..   ..   .. |
++         +         +                   +
+| ..   ..   .. |  2   .. | ..   ..   .. |
++              +         +              +
+|  4   ..   ..   .. |  7   .. | ..   .. |
++                   +         +         +
+| ..    1 | ..   ..   .. |  9   .. | .. |
++         +              +         +    +
+| .. | ..    6 | ..   ..   .. |  8   .. |
++    +         +              +         +
+| ..   .. | ..    5 | ..   ..   ..   11 |
++         +         +                   +
+| ..   ..   .. | ..   10 | ..   ..   .. |
++              +         +              +
+| ..   ..   ..   .. | ..   .. | 12   .. |
++---- ---- ---- ----+---- ----+---- ----+
 ```
 
 ### tango
 ```
 +---+---+---+---+---+---+
 | . | . | . | . | . = . |
++---+---+---+-x-+---+---+
+| . | . = . | . | . | . |
++-x-+---+---+---+---+---+
+| . | . | . | S | S | M |
 +---+---+---+---+---+---+
-| . = . | . | . | . = . |
-+---+---+---+---+---+---+
-| . = . | . | . | S | M |
-+---+---+---+---+---+---+
-| M | S | . | . | . x . |
-+---+---+---+---+---+---+
-| . x . | . | . | . x . |
-+---+---+---+---+---+---+
-| . = . | . | . | . | . |
+| M | M | S | . | . | . |
++---+---+---+---+---+-=-+
+| . | . | . | . = . | . |
++---+---+-x-+---+---+---+
+| . x . | . | . | . | . |
 +---+---+---+---+---+---+
 ```
 
 ### queens
 ```
-⬛⬛⬛⬛⬛🟧🟧⬛
-⬛⬛⬛⬛⬛🟧⬛⬛
-🟥🟥🟥⬛⬛🟧🟧⬛
-🟥🟨🟥🟨⬛⬛⬛⬛
-🟪🟨🟨🟨🟩🟩🟫⬛
-🟪🟪🟪🟦🟦🟩🟫⬛
-🟪🟪🟪🟦🟩🟩🟫🟫
-🟪🟪🟪🟦🟦🟫🟫🟫
+🟫⬛⬛⬛⬛⬛⬛⬛⬛
+🟫⬛⬜⬜⬜⬜⬜🟦⬛
+🟫⬛⬛⬛⬛⬛⬜🟦⬛
+🟫🟫🟦🟦🟦⬛⬜🟦⬛
+🟪🟫🟪🟪🟦⬛🟦🟦⬛
+🟪🟪🟪🟧🟦⬛🟦🟩⬛
+🟥🟧🟧🟧🟦🟦🟦🟩🟨
+🟥🟧🟥🟨🟩🟩🟩🟩🟨
+🟥🟥🟥🟨🟨🟨🟨🟨🟨
 ```
 
 ### minisudoku
@@ -66,88 +69,93 @@ local Telegram-posting cron, conventions, how to use, and how to add a new game.
 ┏━━━━━━━━━━━┳━━━━━━━━━━━┓
 ┃   │   │ 1 ┃   │   │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │ 2 │   ┃   │   │ 1 ┃
+┃ 2 │ 3 │   ┃   │   │   ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃   │ 3 │   ┃   │   │ 2 ┃
+┃ 4 │ 5 │   ┃   │   │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃ 4 │   │   ┃   │ 3 │   ┃
+┃   │   │   ┃   │ 6 │ 4 ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃ 5 │   │   ┃   │ 2 │   ┃
+┃   │   │   ┃   │ 5 │ 3 ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │   │   ┃ 3 │   │   ┃
+┃   │   │   ┃ 6 │   │   ┃
 ┗━━━━━━━━━━━┻━━━━━━━━━━━┛
 ```
 
 ### patches
 ```
 +----+----+----+----+----+----+----+
-| .. | .. | .. | .. | -6 | .. | .. |
+| +4 | .. | .. | .. | +4 | .. | .. |
 +----+----+----+----+----+----+----+
-| .. | .. | -6 | .. | .. | .. | .. |
+| .. | =4 | .. | =4 | .. | .. | .. |
 +----+----+----+----+----+----+----+
-| .. | |6 | .. | .. | .. | .. | +7 |
+| .. | .. | +4 | .. | .. | .. | .. |
 +----+----+----+----+----+----+----+
-| .. | .. | .. | +3 | .. | .. | .. |
+| .. | .. | .. | .. | .. | .. | .. |
 +----+----+----+----+----+----+----+
-| +3 | .. | .. | .. | .. | |6 | .. |
+| .. | .. | .. | .. | =  | .. | .. |
 +----+----+----+----+----+----+----+
-| .. | .. | .. | .. | |6 | .. | .. |
+| .. | .. | .. | =  | .. | |  | .. |
 +----+----+----+----+----+----+----+
-| .. | .. | -6 | .. | .. | .. | .. |
+| .. | .. | =  | .. | .. | .. | -  |
 +----+----+----+----+----+----+----+
 ```
 
 ### wend
 ```
 +---+---+---+---+---+---+---+
-| # | # | S | A | T | # | # |
+| X | A | T | I | N | E | T |
 +---+---+---+---+---+---+---+
-| # | A | F | N | F | I | # |
+| I | # | N | O | D | # | N |
 +---+---+---+---+---+---+---+
-| T | N | # | D | # | W | S |
+| F | # | N | A | M | # | I |
 +---+---+---+---+---+---+---+
-| A | H | S | I | E | T | A |
+| O | U | R | # | E | E | U |
 +---+---+---+---+---+---+---+
-| S | Y | # | L | # | C | T |
+| T | # | N | S | N | # | Q |
 +---+---+---+---+---+---+---+
-| # | E | S | B | P | E | # |
+| C | # | E | U | T | # | I |
 +---+---+---+---+---+---+---+
-| # | # | T | A | S | # | # |
+| O | N | S | S | A | N | T |
 +---+---+---+---+---+---+---+
 
 Words:
-  SAND
-  SWIFT
-  FANTASY
-  SPECTATE
-  ESTABLISH
+  INTEND
+  ANTIQUE
+  FIXATION
+  CONSENSUS
+  TOURNAMENT
 ```
 
 ### pinpoint
 ```
-  1. Fin
-  2. Airlock
-  3. Ballast tanks
-  4. Periscope
-  5. Diving planes (to go underwater)
+  1. Card
+  2. Key
+  3. Bill
+  4. Skate
+  5. Back to the drawing
 
-  answer: Parts of a submarine!
+  answer: Words that come before “board”!
 ```
 
 ### crossclimb
 ```
 game      : crossclimb
-number    : 942
-date      : 2026-11-28
+number    : 943
+date      : 2026-11-29
 difficulty: None
 
 Ladder (word : clue, top -> bottom):
-  gold : The top + bottom rows = A two-word phrase for a sudden migration to a place where precious resources are found, such as California in the mid-1800s. Keep in mind: The first word may be at the bottom.
-  hold : Don't sell yet, as stocks
-  hole : Damage in an old sock, often
-  hose : Tube for spraying water
-  rose : Red flower, or a past-tense verb
-  ruse : Sly and deceptive tactic
-  rush : The top + bottom rows = A two-word phrase for a sudden migration to a place where precious resources are found, such as California in the mid-1800s. Keep in mind: The first word may be at the bottom.
+  white : The top + bottom rows = A two-word phrase for the title animal in Moby-Dick, now a metaphor for an obsessively pursued goal. Keep in mind: The first word may be at the bottom.
+  whine : Complain childishly
+  shine : Be bright, like the sun
+  shire : Word ending the names of many British counties (and one US state)
+  share : Unit of a company's stock
+  shale : Sedimentary rock that splits easily into sheets
+  whale : The top + bottom rows = A two-word phrase for the title animal in Moby-Dick, now a metaphor for an obsessively pursued goal. Keep in mind: The first word may be at the bottom.
+```
+
+### sumbreak
+```
+(no sumbreak.json for 2026-11-29)
 ```
 <!-- DAILY-GAMES-END -->
