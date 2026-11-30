@@ -13,6 +13,34 @@ local Telegram-posting cron, conventions, how to use, and how to add a new game.
 <!-- DAILY-GAMES-START -->
 ## Today's games (2026-11-29)
 
+### pinpoint
+```
+  1. Card
+  2. Key
+  3. Bill
+  4. Skate
+  5. Back to the drawing
+
+  answer: Words that come before “board”!
+```
+
+### crossclimb
+```
+game      : crossclimb
+number    : 943
+date      : 2026-11-29
+difficulty: None
+
+Ladder (word : clue, top -> bottom):
+  white : The top + bottom rows = A two-word phrase for the title animal in Moby-Dick, now a metaphor for an obsessively pursued goal. Keep in mind: The first word may be at the bottom.
+  whine : Complain childishly
+  shine : Be bright, like the sun
+  shire : Word ending the names of many British counties (and one US state)
+  share : Unit of a company's stock
+  shale : Sedimentary rock that splits easily into sheets
+  whale : The top + bottom rows = A two-word phrase for the title animal in Moby-Dick, now a metaphor for an obsessively pursued goal. Keep in mind: The first word may be at the bottom.
+```
+
 ### zip
 ```
 +----+----+----+----+----+----+----+----+
@@ -124,34 +152,6 @@ Words:
   FIXATION
   CONSENSUS
   TOURNAMENT
-```
-
-### pinpoint
-```
-  1. Card
-  2. Key
-  3. Bill
-  4. Skate
-  5. Back to the drawing
-
-  answer: Words that come before “board”!
-```
-
-### crossclimb
-```
-game      : crossclimb
-number    : 943
-date      : 2026-11-29
-difficulty: None
-
-Ladder (word : clue, top -> bottom):
-  white : The top + bottom rows = A two-word phrase for the title animal in Moby-Dick, now a metaphor for an obsessively pursued goal. Keep in mind: The first word may be at the bottom.
-  whine : Complain childishly
-  shine : Be bright, like the sun
-  shire : Word ending the names of many British counties (and one US state)
-  share : Unit of a company's stock
-  shale : Sedimentary rock that splits easily into sheets
-  whale : The top + bottom rows = A two-word phrase for the title animal in Moby-Dick, now a metaphor for an obsessively pursued goal. Keep in mind: The first word may be at the bottom.
 ```
 
 ### sumbreak

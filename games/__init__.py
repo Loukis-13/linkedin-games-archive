@@ -10,8 +10,8 @@ Dispatch tables for the root extract.py / render.py tools.
 """
 import importlib
 
-GAMES = ("zip", "tango", "queens", "minisudoku",
-         "patches", "wend", "pinpoint", "crossclimb", "sumbreak")
+GAMES = ("pinpoint", "crossclimb", "zip", "tango", "queens",
+         "minisudoku", "patches", "wend", "sumbreak")
 
 
 def _mod(game, kind):
