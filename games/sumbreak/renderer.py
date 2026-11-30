@@ -18,6 +18,11 @@ def render(date_str, fmt):
     puz = _c.load(date_str, "sumbreak")
     if puz is None:
         return [f"(no sumbreak.json for {date_str})"]
-    print(puz)
-    ncol = max(len(str(c)) for row in puz["grid"] for c in row)
-    return [" | ".join(c.ljust(ncol) for c in row) for row in puz["grid"]]
+    grid = puz["grid"]
+    ncol = max(len(str(c)) for row in grid for c in row)
+    div = "+" + "+".join(["-"*(ncol+2)] * len(grid[0])) + "+"
+    out = [div]
+    for row in grid:
+        out += ["| " + " | ".join(c.ljust(ncol) for c in row) + " |"]
+        out += [div]
+    return out

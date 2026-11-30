@@ -36,8 +36,15 @@ def parse(date_str, html):
 
     for r in range(rows):
         for c in range(cols):
-            el = board.find("button", attrs={"aria-label": re.compile(rf"(?:linha|Row)\s+{r+1},\s*(?:coluna|column)\s+{c+1}", re.IGNORECASE)})
-            val = re.match(r"(?:Número|Number) ([^,]+)", el["aria-label"], re.IGNORECASE)[1]
+            val = ""
+            if el := board.find("button", attrs={"aria-label": re.compile(rf"(?:linha|Row)\s+{r+1},\s*(?:coluna|column)\s+{c+1}", re.IGNORECASE)}):
+                if m := re.match(r"(?:Número|Number) ([^,]+)", el["aria-label"], re.IGNORECASE):
+                    val = m[1]
+                elif m := re.match(r"(?:Multiplicar por|Multiplly by) ([^,]+)", el["aria-label"], re.IGNORECASE):
+                    val = "*"+m[1]
+                else:
+                    m = re.match(r"^[^,]+", el["aria-label"], re.IGNORECASE)
+                    val = m[0]
             grid[r].append(val)
     
     data = {
