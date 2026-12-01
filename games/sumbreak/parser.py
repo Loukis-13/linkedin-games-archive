@@ -40,7 +40,7 @@ def parse(date_str, html):
             if el := board.find("button", attrs={"aria-label": re.compile(rf"(?:linha|Row)\s+{r+1},\s*(?:coluna|column)\s+{c+1}", re.IGNORECASE)}):
                 if m := re.match(r"(?:Número|Number) ([^,]+)", el["aria-label"], re.IGNORECASE):
                     val = m[1]
-                elif m := re.match(r"(?:Multiplicar por|Multiplly by) ([^,]+)", el["aria-label"], re.IGNORECASE):
+                elif m := re.match(r"(?:Multiplicar por|Multiply by) ([^,]+)", el["aria-label"], re.IGNORECASE):
                     val = "*"+m[1]
                 else:
                     m = re.match(r"^[^,]+", el["aria-label"], re.IGNORECASE)
