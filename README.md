@@ -11,146 +11,144 @@ See [`AGENTS.md`](./AGENTS.md) for the full architecture, the CI pipeline, the
 local Telegram-posting cron, conventions, how to use, and how to add a new game.
 
 <!-- DAILY-GAMES-START -->
-## Today's games (2026-11-30)
+## Today's games (2026-12-01)
 
 ### pinpoint
 ```
-  1. Triangle
-  2. Claves
-  3. Rattle
-  4. Cowbell
-  5. Snare drum
+  1. Houndstooth
+  2. Herringbone
+  3. Paisley
+  4. Tartan (or plaid)
+  5. Pinstripe (as in business suits)
 
-  answer: Percussion instruments!
+  answer: Textile patterns!
 ```
 
 ### crossclimb
 ```
 game      : crossclimb
-number    : 944
-date      : 2026-11-30
+number    : 945
+date      : 2026-12-01
 difficulty: None
 
 Ladder (word : clue, top -> bottom):
-  boar : The top + bottom rows = A two-word phrase for a pig that isn't domesticated. Keep in mind: The first word may be at the bottom.
-  bear : One of three in the story of Goldilocks
-  bead : Piece of an abacus or a rosary
-  bend : Don't be rigid
-  bind : Join, as pages of a book
-  wind : Weather that helps fly a kite
-  wild : The top + bottom rows = A two-word phrase for a pig that isn't domesticated. Keep in mind: The first word may be at the bottom.
+  race : The top + bottom rows = Two words for a high-speed running competition.
+  rare : Very infrequent
+  bare : Unclothed, as hands or feet
+  bars : They're uneven or parallel for gymnasts
+  bass : Type of clef for low voices
+  bash : Hit heavily and repeatedly
+  dash : The top + bottom rows = Two words for a high-speed running competition.
 ```
 
 ### zip
 ```
 +----+----+----+----+----+----+
-| ..   ..   ..   ..   ..    3 |
-+     ---- ---- ----          +
-| .. | ..   ..   ..    1   .. |
-+    +     ---- ----          +
-| .. | .. |  4   ..   ..   .. |
-+    +    +                   +
-| .. | .. |  5   ..   ..   .. |
-+    +    +---- ----          +
-| .. | ..   ..   ..    2   .. |
-+    +---- ---- ----          +
-| ..   ..   ..   ..   ..    6 |
+| ..   ..   ..   ..   ..   .. |
++                             +
+|  1   12    8    7    3    2 |
++                             +
+| ..   ..   ..   ..   ..   .. |
++                             +
+| ..   ..   ..   ..   ..   .. |
++                             +
+| 11    9   10    5    6    4 |
++                             +
+| ..   ..   ..   ..   ..   .. |
 +---- ---- ---- ---- ---- ----+
 ```
 
 ### tango
 ```
 +---+---+---+---+---+---+
-| . | . | . | . | . | . |
+| . | . = . | . = . | . |
 +---+---+---+---+---+---+
-| M | S | . | . | . x . |
-+---+---+---+---+-x-+---+
-| . | S | S | . x . | . |
+| . | . | M | M | . | . |
 +---+---+---+---+---+---+
-| . | . x . | S | M | . |
-+---+-=-+---+---+---+---+
-| . x . | . | . | M | S |
+| . | . | M | S | . | . |
 +---+---+---+---+---+---+
-| . | . | . | . | . | . |
+| . | . | S | S | . | . |
++---+---+---+---+---+---+
+| . | . | S | M | . | . |
++---+---+---+---+---+---+
+| . | . = . | . x . | . |
 +---+---+---+---+---+---+
 ```
 
 ### queens
 ```
-🟨🟨🟨🟨🟨🟨🟨
-🟨🟨🟨🟨🟨🟧🟨
-🟨🟨🟥🟨🟨🟧🟨
-🟨🟨🟥🟩🟩🟧🟨
-🟦🟨🟥🟩🟩🟧🟪
-🟦🟫🟥🟩🟩🟧🟪
-🟦🟫🟥🟩🟩🟧🟪
+🟥🟥🟥🟧🟨🟨🟨
+🟥🟥🟩🟧🟧🟨🟨
+🟦🟥🟩🟪🟧🟨🟨
+🟦🟥🟩🟪🟧🟧🟨
+🟦🟦🟪🟪🟪🟧🟨
+🟦🟦🟪🟫🟫🟧🟧
+🟦🟦🟪🟪🟪🟧🟧
 ```
 
 ### minisudoku
 ```
 ┏━━━━━━━━━━━┳━━━━━━━━━━━┓
-┃   │   │   ┃   │ 1 │ 2 ┃
+┃   │   │ 1 ┃   │   │ 6 ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │ 6 │ 1 ┃   │ 3 │ 4 ┃
+┃   │ 2 │   ┃ 4 │   │   ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃   │ 2 │ 3 ┃   │   │   ┃
+┃ 3 │   │ 5 ┃   │ 6 │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │   │   ┃ 1 │ 2 │   ┃
+┃   │ 6 │   ┃ 1 │   │ 3 ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃ 6 │ 1 │   ┃ 3 │ 4 │   ┃
+┃   │   │ 2 ┃   │ 4 │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃ 5 │ 3 │   ┃   │   │   ┃
+┃ 1 │   │   ┃ 5 │   │   ┃
 ┗━━━━━━━━━━━┻━━━━━━━━━━━┛
 ```
 
 ### patches
 ```
 +----+----+----+----+----+----+
-| +12 | .. | .. | .. | .. | .. |
+| .. | .. | .. | -3 | .. | +4 |
 +----+----+----+----+----+----+
-| .. | .. | .. | .. | .. | .. |
+| .. | .. | +6 | .. | .. | .. |
 +----+----+----+----+----+----+
-| .. | .. | .. | -12 | .. | .. |
+| +5 | .. | .. | .. | +2 | .. |
 +----+----+----+----+----+----+
-| .. | .. | |3 | .. | .. | .. |
+| .. | +2 | .. | .. | .. | +4 |
 +----+----+----+----+----+----+
-| .. | .. | .. | .. | .. | .. |
+| .. | .. | .. | +6 | .. | .. |
 +----+----+----+----+----+----+
-| .. | .. | .. | .. | .. | +9 |
+| +2 | .. | |2 | .. | .. | .. |
 +----+----+----+----+----+----+
 ```
 
 ### wend
 ```
 +---+---+---+---+---+
-| L | A | W | E | L |
+| L | Y | M | O | Y |
 +---+---+---+---+---+
-| # | O | E | Z | T |
+| E | N | # | N | E |
 +---+---+---+---+---+
-| # | N | L | A | T |
+| P | O | # | H | O |
 +---+---+---+---+---+
-| # | L | Y | H | I |
+| I | L | # | R | N |
 +---+---+---+---+---+
-| # | # | # | # | L |
+| O | N | E | E | E |
 +---+---+---+---+---+
 
 Words:
-  LAW
-  ONLY
-  HAZEL
-  LITTLE
+  HONE
+  MONEY
+  LONELY
+  PIONEER
 ```
 
 ### sumbreak
 ```
-+----+----+----+-----+
-|  2 | *2 |  4 |   8 |
-+----+----+----+-----+
-| *2 |  2 |  8 | 256 |
-+----+----+----+-----+
-|  1 |  4 | 16 |  *4 |
-+----+----+----+-----+
-|  1 |  1 | *4 |   8 |
-+----+----+----+-----+
++---+---+---+
+| 1 | 1 | 1 |
++---+---+---+
+| 1 | 1 | 4 |
++---+---+---+
+| 2 | 1 | 4 |
++---+---+---+
 ```
 <!-- DAILY-GAMES-END -->
