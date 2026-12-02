@@ -11,7 +11,7 @@ See [`AGENTS.md`](./AGENTS.md) for the full architecture, the CI pipeline, the
 local Telegram-posting cron, conventions, how to use, and how to add a new game.
 
 <!-- DAILY-GAMES-START -->
-## Today's games (2026-12-01)
+## Today's games (2026-12-02)
 
 ### pinpoint
 ```
@@ -27,8 +27,8 @@ local Telegram-posting cron, conventions, how to use, and how to add a new game.
 ### crossclimb
 ```
 game      : crossclimb
-number    : 945
-date      : 2026-12-01
+number    : 946
+date      : 2026-12-02
 difficulty: None
 
 Ladder (word : clue, top -> bottom):
