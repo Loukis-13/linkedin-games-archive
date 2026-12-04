@@ -11,151 +11,151 @@ See [`AGENTS.md`](./AGENTS.md) for the full architecture, the CI pipeline, the
 local Telegram-posting cron, conventions, how to use, and how to add a new game.
 
 <!-- DAILY-GAMES-START -->
-## Today's games (2026-12-03)
+## Today's games (2026-12-04)
 
 ### pinpoint
 ```
-  1. Milk chocolate
-  2. Square flag
-  3. Fondue
-  4. Political neutrality
-  5. Multi-tool pocketknives
+  1. Starting
+  2. Turning
+  3. Data
+  4. Decimal
+  5. Get to the (say your main idea)
 
-  answer: Things associated with Switzerland 🇨🇭!
+  answer: Words that come before “point”!
 ```
 
 ### crossclimb
 ```
 game      : crossclimb
-number    : 947
-date      : 2026-12-03
+number    : 948
+date      : 2026-12-04
 difficulty: None
 
 Ladder (word : clue, top -> bottom):
-  shop : The top + bottom rows = A compound word for a seminar in which skills are demonstrated and learned. Keep in mind: The first word may be at the bottom.
-  shot : ___ put (track-and-field event)
-  soot : Residue from combustion
-  sort : Separate into their respective categories
-  fort : Secure military building
-  fork : Utensil used to eat pasta
-  work : The top + bottom rows = A compound word for a seminar in which skills are demonstrated and learned. Keep in mind: The first word may be at the bottom.
+  hard : The top + bottom rows = A two-word phrase for a printed version of an electronic file. Keep in mind: The first word may be at the bottom.
+  hare : Tortoise's fabled opponent
+  have : Possess
+  cave : Earth feature that's also a synonym for "relent"
+  cape : Garment fastened to a superhero's neck
+  cope : Successfully deal with difficulties
+  copy : The top + bottom rows = A two-word phrase for a printed version of an electronic file. Keep in mind: The first word may be at the bottom.
 ```
 
 ### zip
 ```
 +----+----+----+----+----+----+----+
-| ..   ..   ..   10   ..   ..   11 |
+| ..    7   ..   ..   ..   ..    1 |
 +                                  +
-| ..   ..    8   ..   ..    6   .. |
+| ..   ..   ..    3   ..   ..   .. |
 +                                  +
-|  9   ..   ..   ..   ..   ..   .. |
+| ..   ..   ..   ..   ..    5   .. |
 +                                  +
-| ..    1   ..   ..   ..   12   .. |
+| ..   ..   ..   ..   ..   ..   .. |
 +                                  +
-| ..   ..   ..   ..   ..   ..    4 |
+| ..    6   ..   ..   ..   ..   .. |
 +                                  +
-| ..    7   ..   ..    5   ..   .. |
+| ..   ..   ..    2   ..   ..   .. |
 +                                  +
-|  2   ..   ..    3   ..   ..   .. |
+|  8   ..   ..   ..   ..    4   .. |
 +---- ---- ---- ---- ---- ---- ----+
 ```
 
 ### tango
 ```
 +---+---+---+---+---+---+
-| . | M | S | S | . | . |
+| M | . | . | . | . | S |
 +---+---+---+---+---+---+
-| . | M | M | S | . | . |
+| M | . | . | . | . | M |
++---+---+-=-+-x-+---+---+
+| . | . x . | . x . | . |
 +---+---+---+---+---+---+
-| . | . | . | . | . | . |
+| . | . x . | . = . | . |
++---+---+-x-+-x-+---+---+
+| M | . | . | . | . | S |
 +---+---+---+---+---+---+
-| . | . | . | . | . | . |
-+---+---+---+---+---+---+
-| . | . | . | . | . | . |
-+---+---+-x-+-x-+-=-+---+
-| . | . | . | . | . | . |
+| S | . | . | . | . | M |
 +---+---+---+---+---+---+
 ```
 
 ### queens
 ```
-🟧🟧🟧🟧🟧🟧🟧🟧
-🟧🟧🟨🟨🟨🟨🟧🟧
-🟥🟨🟨🟩🟩🟨🟨🟧
-🟥🟨🟩🟩🟩🟩🟦🟧
-🟥🟨🟩🟩🟩🟩🟦🟧
-🟥🟨🟨🟩🟩🟪🟦🟧
-🟥🟥🟨🟫🟪🟪🟧🟧
-🟥🟥🟥🟫🟫⬛⬛⬛
+🟥🟧🟧🟧🟨🟨🟨🟩
+🟥🟥🟧🟧🟨🟨🟩🟩
+🟥🟥🟦🟦🟦🟩🟩🟩
+🟪🟪🟪🟦🟦🟩🟩🟩
+🟪🟪🟦🟦🟦🟩🟩🟩
+🟫🟦🟦🟦🟦🟦🟩🟩
+🟫🟫🟦⬛⬛🟦🟦🟦
+🟫🟫⬛⬛⬛🟦🟦🟦
 ```
 
 ### minisudoku
 ```
 ┏━━━━━━━━━━━┳━━━━━━━━━━━┓
-┃   │ 2 │ 1 ┃   │   │   ┃
+┃   │   │ 4 ┃   │   │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃ 3 │   │   ┃ 6 │   │   ┃
+┃   │ 1 │   ┃ 4 │   │   ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃ 4 │   │   ┃ 1 │   │   ┃
+┃ 5 │   │ 1 ┃   │   │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │ 3 │ 6 ┃ 5 │   │   ┃
+┃   │ 6 │   ┃ 3 │   │   ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
 ┃   │   │   ┃   │ 5 │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │   │   ┃   │   │ 3 ┃
+┃   │   │   ┃   │   │ 2 ┃
 ┗━━━━━━━━━━━┻━━━━━━━━━━━┛
 ```
 
 ### patches
 ```
-+----+----+----+----+----+----+
-| .. | .. | +6 | .. | .. | .. |
-+----+----+----+----+----+----+
-| .. | =  | .. | .. | .. | .. |
-+----+----+----+----+----+----+
-| +4 | .. | .. | +4 | .. | .. |
-+----+----+----+----+----+----+
-| .. | .. | +8 | .. | .. | +4 |
-+----+----+----+----+----+----+
-| .. | .. | .. | .. | =  | .. |
-+----+----+----+----+----+----+
-| .. | .. | .. | +2 | .. | .. |
-+----+----+----+----+----+----+
++----+----+----+----+----+----+----+
+| +2 | .. | +3 | .. | +2 | .. | |2 |
++----+----+----+----+----+----+----+
+| .. | |3 | .. | .. | .. | +3 | .. |
++----+----+----+----+----+----+----+
+| +2 | .. | +2 | .. | =4 | .. | +2 |
++----+----+----+----+----+----+----+
+| .. | .. | .. | .. | .. | .. | .. |
++----+----+----+----+----+----+----+
+| +2 | .. | =4 | .. | +2 | .. | +2 |
++----+----+----+----+----+----+----+
+| .. | +3 | .. | .. | .. | -3 | .. |
++----+----+----+----+----+----+----+
+| -2 | .. | +2 | .. | +2 | .. | +2 |
++----+----+----+----+----+----+----+
 ```
 
 ### wend
 ```
-+---+---+---+---+---+---+---+
-| I | M | E | E | L | G | N |
-+---+---+---+---+---+---+---+
-| D | S | N | # | # | # | A |
-+---+---+---+---+---+---+---+
-| O | I | I | R | T | # | I |
-+---+---+---+---+---+---+---+
-| N | T | A | # | # | # | R |
-+---+---+---+---+---+---+---+
-| A | H | L | O | N | # | T |
-+---+---+---+---+---+---+---+
-| L | S | K | # | # | # | S |
-+---+---+---+---+---+---+---+
-| M | U | E | T | E | E | R |
-+---+---+---+---+---+---+---+
++---+---+---+---+---+---+
+| A | E | # | # | I | O |
++---+---+---+---+---+---+
+| R | R | U | T | S | M |
++---+---+---+---+---+---+
+| E | M | # | # | T | E |
++---+---+---+---+---+---+
+| T | A | C | E | R | M |
++---+---+---+---+---+---+
+| N | L | I | S | G | R |
++---+---+---+---+---+---+
+| E | I | # | # | O | U |
++---+---+---+---+---+---+
 
 Words:
-  TRIANGLE
-  TRIATHLON
-  MUSKETEERS
-  DIMENSIONAL
+  CAMERA
+  GOURMET
+  MOISTURE
+  RESILIENT
 ```
 
 ### sumbreak
 ```
 +-------+-------+-------+
-| 1     | 1     | 1     |
+| 1     | Add 2 | 3     |
 +-------+-------+-------+
-| Add 2 | 2     | Add 2 |
+| 1     | 4     | Add 2 |
 +-------+-------+-------+
-| 3     | 6     | 6     |
+|       | Add 2 | 5     |
 +-------+-------+-------+
 ```
 <!-- DAILY-GAMES-END -->
