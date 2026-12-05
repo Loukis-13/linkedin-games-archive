@@ -1,0 +1,61 @@
+{
+  "game": "minisudoku",
+  "date": "2026-12-05",
+  "grid_size": [
+    6,
+    6
+  ],
+  "cells": [
+    [
+      null,
+      null,
+      1,
+      2,
+      3,
+      null
+    ],
+    [
+      null,
+      2,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      4,
+      1,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      5,
+      null
+    ],
+    [
+      null,
+      6,
+      2,
+      4,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  ],
+  "number": "481",
+  "title": "High Five",
+  "difficulty": "Hard"
+}
