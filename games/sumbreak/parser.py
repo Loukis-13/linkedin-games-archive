@@ -42,6 +42,8 @@ def parse(date_str, html):
                     val = m[1]
                 elif m := re.match(r"(?:Multiplicar por|Multiply by) ([^,]+)", el["aria-label"], re.IGNORECASE):
                     val = "*"+m[1]
+                elif m := re.match(r"(?:Adicionar|Add) ([^,]+)", el["aria-label"], re.IGNORECASE):
+                    val = "+"+m[1]
                 else:
                     m = re.match(r"^[^,]+", el["aria-label"], re.IGNORECASE)
                     val = m[0]
