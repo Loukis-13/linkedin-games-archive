@@ -11,145 +11,148 @@ See [`AGENTS.md`](./AGENTS.md) for the full architecture, the CI pipeline, the
 local Telegram-posting cron, conventions, how to use, and how to add a new game.
 
 <!-- DAILY-GAMES-START -->
-## Today's games (2026-12-07)
+## Today's games (2026-12-08)
 
 ### pinpoint
 ```
-  1. Malé
-  2. Ulaanbaatar
-  3. Jakarta
-  4. Tokyo
-  5. New Delhi
+  1. Frame
+  2. Post
+  3. Headboard
+  4. Mattress
+  5. Blanket and pillows
 
-  answer: Capital cities in Asia!
+  answer: Parts of a bed!
 ```
 
 ### crossclimb
 ```
 game      : crossclimb
-number    : 951
-date      : 2026-12-07
+number    : 952
+date      : 2026-12-08
 difficulty: None
 
 Ladder (word : clue, top -> bottom):
-  land : The top + bottom rows = A compound word for a person who rents property to tenants. Keep in mind: The first word may be at the bottom.
-  lane : Division of a wide road
-  wane : Shrink, like the moon often appears to do
-  ware : Ending for "hard" or "soft," in computing
-  wore : Was clothed in
-  lore : Traditional stories often handed down
-  lord : The top + bottom rows = A compound word for a person who rents property to tenants. Keep in mind: The first word may be at the bottom.
+  bees : The top + bottom rows = Insects that make honey, and a place where a group of them lives. Keep in mind: The first word may be at the bottom.
+  bets : Common actions at a casino
+  bits : ___ and pieces (debris)
+  bite : Take a mouthful of, as solid food
+  bike : Tour de France vehicle, for short
+  hike : Walk through nature
+  hive : The top + bottom rows = Insects that make honey, and a place where a group of them lives. Keep in mind: The first word may be at the bottom.
 ```
 
 ### zip
 ```
-+----+----+----+----+----+----+
-|  6   ..   ..   ..   ..   .. |
-+               ---- ----     +
-| ..    4   ..   ..    5 | .. |
-+               ----     +    +
-| ..   ..   ..    1 | .. | .. |
-+                   +    +    +
-| .. | .. |  2   ..   ..   .. |
-+    +    +----               +
-| .. |  3   ..   ..    8   .. |
-+    +---- ----               +
-| ..   ..   ..   ..   ..    7 |
-+---- ---- ---- ---- ---- ----+
++----+----+----+----+----+----+----+
+| ..   ..    2   ..   ..   ..   .. |
++                                  +
+| ..    9   ..    4   ..   ..   .. |
++                                  +
+|  8   ..   ..   ..   12   ..   .. |
++                                  +
+| ..   10   ..   ..   ..    5   .. |
++                                  +
+| ..   ..    3   ..   ..   ..    1 |
++                                  +
+| ..   ..   ..   11   ..    6   .. |
++                                  +
+| ..   ..   ..   ..    7   ..   .. |
++---- ---- ---- ---- ---- ---- ----+
 ```
 
 ### tango
 ```
 +---+---+---+---+---+---+
-| . | M | . | M | . | M |
-+-x-+---+-=-+---+-=-+---+
-| . | M | . | M | . | S |
+| M | M | . | . | . | . |
 +---+---+---+---+---+---+
-| . | . | . | . | . | . |
-+---+---+---+---+---+---+
-| . | . | . | . | . | . |
-+---+---+---+---+---+---+
-| M | . | S | . | M | . |
-+---+-=-+---+-x-+---+-x-+
-| S | . | M | . | M | . |
+| M | . | . | . | . x . |
++---+---+---+---+-=-+---+
+| S | S | . | . | . | . |
++---+---+---+---+-x-+---+
+| . | M | . | . | . x . |
++---+---+---+---+---+-=-+
+| M | M | . | . | . | . |
++---+---+---+---+---+-x-+
+| . | . | . | . | . = . |
 +---+---+---+---+---+---+
 ```
 
 ### queens
 ```
-🟥🟥🟥🟩🟩🟩🟨🟩
-🟩🟧🟩🟩🟩🟩🟨🟩
-🟩🟧🟩🟩🟩🟩🟨🟩
-🟩🟧🟦🟦🟦🟩🟩🟩
-🟩🟩🟩🟩🟩🟩🟩🟩
-🟪🟫🟫🟫🟩🟩🟩🟩
-🟪🟩🟩🟩🟩🟩🟩🟩
-🟪🟩🟩🟩⬛⬛⬛🟩
+🟥🟧🟧🟨🟨🟧🟧🟧
+🟥🟥🟧🟧🟧🟧🟧🟧
+🟥🟥🟥🟩🟩🟧🟧🟧
+🟥🟥🟥🟩🟩🟧🟪🟧
+🟥🟥🟥🟩🟩🟪🟪🟪
+🟥🟥🟥🟩🟩🟦🟪🟪
+🟥🟥🟥🟩🟩🟦🟦🟫
+⬛⬛⬛🟩🟩🟫🟫🟫
 ```
 
 ### minisudoku
 ```
 ┏━━━━━━━━━━━┳━━━━━━━━━━━┓
-┃   │ 1 │ 2 ┃ 3 │   │   ┃
+┃   │   │ 2 ┃ 1 │   │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃ 4 │   │ 5 ┃   │ 6 │   ┃
+┃   │ 6 │   ┃   │ 3 │   ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃ 1 │ 6 │   ┃ 5 │ 4 │   ┃
+┃   │ 1 │   ┃   │ 4 │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃ 5 │   │ 4 ┃   │ 3 │   ┃
+┃ 2 │   │   ┃   │   │ 5 ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃   │ 4 │ 1 ┃ 6 │   │   ┃
+┃ 1 │   │   ┃   │   │ 6 ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │   │   ┃   │   │   ┃
+┃   │ 2 │ 3 ┃ 4 │ 5 │   ┃
 ┗━━━━━━━━━━━┻━━━━━━━━━━━┛
 ```
 
 ### patches
 ```
 +----+----+----+----+----+----+
-| .. | +6 | -4 | .. | .. | .. |
+| .. | +4 | .. | .. | .. | .. |
++----+----+----+----+----+----+
+| .. | +2 | +2 | .. | .. | .. |
 +----+----+----+----+----+----+
 | .. | .. | .. | .. | .. | .. |
 +----+----+----+----+----+----+
-| .. | .. | .. | .. | +6 | +5 |
-+----+----+----+----+----+----+
-| +3 | +4 | .. | .. | .. | .. |
-+----+----+----+----+----+----+
 | .. | .. | .. | .. | .. | .. |
 +----+----+----+----+----+----+
-| .. | .. | .. | -6 | +2 | .. |
+| .. | .. | .. | =  | |  | .. |
++----+----+----+----+----+----+
+| .. | .. | .. | .. | -  | .. |
 +----+----+----+----+----+----+
 ```
 
 ### wend
 ```
 +---+---+---+---+---+
-| # | D | E | C | # |
+| O | Z | E | N | C |
 +---+---+---+---+---+
-| D | E | # | K | D |
+| O | # | # | I | E |
 +---+---+---+---+---+
-| A | F | O | R | R |
+| Z | Z | # | Z | Z |
 +---+---+---+---+---+
-| R | G | # | W | A |
+| A | S | # | # | A |
 +---+---+---+---+---+
-| # | H | S | A | # |
+| J | I | Z | E | M |
 +---+---+---+---+---+
 
 Words:
-  ASH
-  DECK
-  GRADE
-  FORWARD
+  OOZE
+  ZINC
+  SIZE
+  JAZZ
+  MAZE
 ```
 
 ### sumbreak
 ```
 +----+----+----+
-| 1  | 1  | 1  |
+| 1  | 1  | 2  |
 +----+----+----+
-| 1  | 4  | 16 |
+| 4  | *2 | 2  |
 +----+----+----+
-| 4  | 2  | 2  |
+| 8  | 8  | 4  |
 +----+----+----+
 ```
 <!-- DAILY-GAMES-END -->
