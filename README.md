@@ -11,148 +11,146 @@ See [`AGENTS.md`](./AGENTS.md) for the full architecture, the CI pipeline, the
 local Telegram-posting cron, conventions, how to use, and how to add a new game.
 
 <!-- DAILY-GAMES-START -->
-## Today's games (2026-12-08)
+## Today's games (2026-12-09)
 
 ### pinpoint
 ```
-  1. Frame
-  2. Post
-  3. Headboard
-  4. Mattress
-  5. Blanket and pillows
+  1. Crab legs
+  2. Lords a-leaping
+  3. Bowling pins
+  4. Digits in the decimal system
+  5. Fingers (use them to count to)
 
-  answer: Parts of a bed!
+  answer: Things that come in groups of 10!
 ```
 
 ### crossclimb
 ```
 game      : crossclimb
-number    : 952
-date      : 2026-12-08
+number    : 953
+date      : 2026-12-09
 difficulty: None
 
 Ladder (word : clue, top -> bottom):
-  bees : The top + bottom rows = Insects that make honey, and a place where a group of them lives. Keep in mind: The first word may be at the bottom.
-  bets : Common actions at a casino
-  bits : ___ and pieces (debris)
-  bite : Take a mouthful of, as solid food
-  bike : Tour de France vehicle, for short
-  hike : Walk through nature
-  hive : The top + bottom rows = Insects that make honey, and a place where a group of them lives. Keep in mind: The first word may be at the bottom.
+  moon : The top + bottom rows = A two-word phrase for a celestial phase also known as "first quarter" or "last quarter." Keep in mind: The first word may be at the bottom.
+  toon : Short word for an animation
+  tool : Item that helps with a task
+  toll : Fee paid to drive on a bridge or a road
+  tall : "That's a ___ order" (response to a difficult request)
+  hall : ___ of Fame (place for the greatest)
+  half : The top + bottom rows = A two-word phrase for a celestial phase also known as "first quarter" or "last quarter." Keep in mind: The first word may be at the bottom.
 ```
 
 ### zip
 ```
-+----+----+----+----+----+----+----+
-| ..   ..    2   ..   ..   ..   .. |
-+                                  +
-| ..    9   ..    4   ..   ..   .. |
-+                                  +
-|  8   ..   ..   ..   12   ..   .. |
-+                                  +
-| ..   10   ..   ..   ..    5   .. |
-+                                  +
-| ..   ..    3   ..   ..   ..    1 |
-+                                  +
-| ..   ..   ..   11   ..    6   .. |
-+                                  +
-| ..   ..   ..   ..    7   ..   .. |
-+---- ---- ---- ---- ---- ---- ----+
++----+----+----+----+----+----+
+| ..   ..   ..    8    1   .. |
++                             +
+| ..   ..   ..   ..   ..   .. |
++                             +
+|  7    2   ..   ..   ..   .. |
++                             +
+| ..   ..   ..   ..    5    3 |
++                             +
+| ..   ..   ..   ..   ..   .. |
++                             +
+| ..    6    4   ..   ..   .. |
++---- ---- ---- ---- ---- ----+
 ```
 
 ### tango
 ```
 +---+---+---+---+---+---+
-| M | M | . | . | . | . |
+| M | M | S | M | S | S |
 +---+---+---+---+---+---+
-| M | . | . | . | . x . |
-+---+---+---+---+-=-+---+
-| S | S | . | . | . | . |
-+---+---+---+---+-x-+---+
-| . | M | . | . | . x . |
-+---+---+---+---+---+-=-+
-| M | M | . | . | . | . |
-+---+---+---+---+---+-x-+
-| . | . | . | . | . = . |
+| . = . | . = . | . x . |
++---+---+---+---+---+---+
+| . | . | . | . | . | . |
++---+---+---+---+---+---+
+| . | . | . | . | . | . |
++---+---+---+---+---+---+
+| . = . | . x . | . = . |
++---+---+---+---+---+---+
+| S | M | M | S | M | S |
 +---+---+---+---+---+---+
 ```
 
 ### queens
 ```
-🟥🟧🟧🟨🟨🟧🟧🟧
-🟥🟥🟧🟧🟧🟧🟧🟧
-🟥🟥🟥🟩🟩🟧🟧🟧
-🟥🟥🟥🟩🟩🟧🟪🟧
-🟥🟥🟥🟩🟩🟪🟪🟪
-🟥🟥🟥🟩🟩🟦🟪🟪
-🟥🟥🟥🟩🟩🟦🟦🟫
-⬛⬛⬛🟩🟩🟫🟫🟫
+🟪🟪🟪🟪🟧🟧🟧🟧🟨
+🟩🟩🟩🟩🟩🟩🟩🟧🟨
+🟩🟩🟩⬜⬜⬜🟩🟩🟨
+🟩🟥⬜⬜⬜⬜⬜🟩🟨
+🟥🟥⬜⬜⬜⬜⬜🟩🟩
+🟫🟥⬜⬜⬜⬜⬜🟩🟥
+🟫🟥🟥⬜⬜⬜🟥🟥🟥
+🟫⬛🟥🟥🟥🟥🟥🟥🟥
+🟫⬛⬛⬛⬛🟦🟦🟦🟦
 ```
 
 ### minisudoku
 ```
 ┏━━━━━━━━━━━┳━━━━━━━━━━━┓
-┃   │   │ 2 ┃ 1 │   │   ┃
+┃   │   │ 3 ┃   │ 4 │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │ 6 │   ┃   │ 3 │   ┃
+┃   │ 1 │   ┃ 2 │   │   ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃   │ 1 │   ┃   │ 4 │   ┃
+┃   │   │ 1 ┃   │   │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃ 2 │   │   ┃   │   │ 5 ┃
+┃   │   │   ┃ 3 │   │   ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃ 1 │   │   ┃   │   │ 6 ┃
+┃   │   │ 4 ┃   │ 3 │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │ 2 │ 3 ┃ 4 │ 5 │   ┃
+┃   │ 2 │   ┃ 5 │   │   ┃
 ┗━━━━━━━━━━━┻━━━━━━━━━━━┛
 ```
 
 ### patches
 ```
 +----+----+----+----+----+----+
-| .. | +4 | .. | .. | .. | .. |
+| .. | .. | +3 | |  | .. | .. |
 +----+----+----+----+----+----+
-| .. | +2 | +2 | .. | .. | .. |
+| .. | +3 | .. | .. | =  | .. |
 +----+----+----+----+----+----+
-| .. | .. | .. | .. | .. | .. |
+| .. | +4 | .. | .. | -  | .. |
 +----+----+----+----+----+----+
-| .. | .. | .. | .. | .. | .. |
+| .. | +3 | .. | .. | -  | .. |
 +----+----+----+----+----+----+
-| .. | .. | .. | =  | |  | .. |
+| .. | +4 | .. | .. | -  | .. |
 +----+----+----+----+----+----+
-| .. | .. | .. | .. | -  | .. |
+| .. | .. | +3 | -  | .. | .. |
 +----+----+----+----+----+----+
 ```
 
 ### wend
 ```
 +---+---+---+---+---+
-| O | Z | E | N | C |
+| F | E | # | E | C |
 +---+---+---+---+---+
-| O | # | # | I | E |
+| F | E | S | E | C |
 +---+---+---+---+---+
-| Z | Z | # | Z | Z |
+| O | Y | S | D | U |
 +---+---+---+---+---+
-| A | S | # | # | A |
+| C | R | E | M | S |
 +---+---+---+---+---+
-| J | I | Z | E | M |
+| # | R | E | M | # |
 +---+---+---+---+---+
 
 Words:
-  OOZE
-  ZINC
-  SIZE
-  JAZZ
-  MAZE
+  MESS
+  MERRY
+  COFFEE
+  SUCCEED
 ```
 
 ### sumbreak
 ```
-+----+----+----+
-| 1  | 1  | 2  |
-+----+----+----+
-| 4  | *2 | 2  |
-+----+----+----+
-| 8  | 8  | 4  |
-+----+----+----+
++---+---+---+
+| 1 | 2 | 1 |
++---+---+---+
+| 1 | 2 | 1 |
++---+---+---+
+| 2 | 2 | 4 |
++---+---+---+
 ```
 <!-- DAILY-GAMES-END -->
