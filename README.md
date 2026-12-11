@@ -11,146 +11,148 @@ See [`AGENTS.md`](./AGENTS.md) for the full architecture, the CI pipeline, the
 local Telegram-posting cron, conventions, how to use, and how to add a new game.
 
 <!-- DAILY-GAMES-START -->
-## Today's games (2026-12-09)
+## Today's games (2026-12-11)
 
 ### pinpoint
 ```
-  1. Crab legs
-  2. Lords a-leaping
-  3. Bowling pins
-  4. Digits in the decimal system
-  5. Fingers (use them to count to)
+  1. Parallel
+  2. Double
+  3. Amusement
+  4. Jurassic
+  5. Walk in the (something easy)
 
-  answer: Things that come in groups of 10!
+  answer: Words that come before "park"!
 ```
 
 ### crossclimb
 ```
 game      : crossclimb
-number    : 953
-date      : 2026-12-09
+number    : 955
+date      : 2026-12-11
 difficulty: None
 
 Ladder (word : clue, top -> bottom):
-  moon : The top + bottom rows = A two-word phrase for a celestial phase also known as "first quarter" or "last quarter." Keep in mind: The first word may be at the bottom.
-  toon : Short word for an animation
-  tool : Item that helps with a task
-  toll : Fee paid to drive on a bridge or a road
-  tall : "That's a ___ order" (response to a difficult request)
-  hall : ___ of Fame (place for the greatest)
-  half : The top + bottom rows = A two-word phrase for a celestial phase also known as "first quarter" or "last quarter." Keep in mind: The first word may be at the bottom.
+  bill : The top + bottom rows = Two words for a prominent part of a bird's face.
+  bell : Large item in many a church tower
+  tell : Reveal, as a secret
+  teal : Green-blue hue
+  peal : Make a loud, resonant sound, like another answer in this puzzle might
+  peak : The highest point, as of a mountain
+  beak : The top + bottom rows = Two words for a prominent part of a bird's face.
 ```
 
 ### zip
 ```
 +----+----+----+----+----+----+
-| ..   ..   ..    8    1   .. |
+| ..   ..   ..   ..   ..    6 |
 +                             +
-| ..   ..   ..   ..   ..   .. |
+| ..    1   ..    5   ..   .. |
 +                             +
-|  7    2   ..   ..   ..   .. |
+| ..   ..   ..   ..   ..    3 |
 +                             +
-| ..   ..   ..   ..    5    3 |
+|  7   ..   ..   ..   ..   .. |
 +                             +
-| ..   ..   ..   ..   ..   .. |
+| ..   ..    4   ..    2   .. |
 +                             +
-| ..    6    4   ..   ..   .. |
+|  8   ..   ..   ..   ..   .. |
 +---- ---- ---- ---- ---- ----+
 ```
 
 ### tango
 ```
 +---+---+---+---+---+---+
-| M | M | S | M | S | S |
+| M | . | . | . | . | . |
++---+---+-=-+---+---+---+
+| S | M | . | . | . | . |
++---+---+---+-=-+---+---+
+| . | M | . | . | . | . |
 +---+---+---+---+---+---+
-| . = . | . = . | . x . |
-+---+---+---+---+---+---+
-| . | . | . | . | . | . |
-+---+---+---+---+---+---+
-| . | . | . | . | . | . |
-+---+---+---+---+---+---+
-| . = . | . x . | . = . |
-+---+---+---+---+---+---+
-| S | M | M | S | M | S |
+| . | . | . | M | . | . |
++---+---+---+---+---+-x-+
+| . | . | S | S | . | . |
++---+---+---+---+-=-+---+
+| . | . | S | . | . | . |
 +---+---+---+---+---+---+
 ```
 
 ### queens
 ```
-🟪🟪🟪🟪🟧🟧🟧🟧🟨
-🟩🟩🟩🟩🟩🟩🟩🟧🟨
-🟩🟩🟩⬜⬜⬜🟩🟩🟨
-🟩🟥⬜⬜⬜⬜⬜🟩🟨
-🟥🟥⬜⬜⬜⬜⬜🟩🟩
-🟫🟥⬜⬜⬜⬜⬜🟩🟥
-🟫🟥🟥⬜⬜⬜🟥🟥🟥
-🟫⬛🟥🟥🟥🟥🟥🟥🟥
-🟫⬛⬛⬛⬛🟦🟦🟦🟦
+🟥🟥🟥🟥🟧🟧🟨
+🟥🟥🟥🟧🟧🟧🟧
+🟥🟥🟥🟩🟩🟩🟩
+🟥🟥🟦🟦🟩🟩🟪
+🟥🟦🟦🟦🟦🟪🟪
+🟥🟫🟫🟫🟫🟪🟪
+🟥🟥🟫🟫🟪🟪🟪
 ```
 
 ### minisudoku
 ```
 ┏━━━━━━━━━━━┳━━━━━━━━━━━┓
-┃   │   │ 3 ┃   │ 4 │   ┃
+┃   │   │   ┃   │ 4 │ 2 ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │ 1 │   ┃ 2 │   │   ┃
+┃   │   │   ┃ 6 │   │ 5 ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃   │   │ 1 ┃   │   │   ┃
+┃   │   │   ┃   │ 1 │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │   │   ┃ 3 │   │   ┃
+┃   │ 5 │   ┃   │   │   ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃   │   │ 4 ┃   │ 3 │   ┃
+┃ 5 │   │ 2 ┃   │   │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │ 2 │   ┃ 5 │   │   ┃
+┃ 3 │ 1 │   ┃   │   │   ┃
 ┗━━━━━━━━━━━┻━━━━━━━━━━━┛
 ```
 
 ### patches
 ```
-+----+----+----+----+----+----+
-| .. | .. | +3 | |  | .. | .. |
-+----+----+----+----+----+----+
-| .. | +3 | .. | .. | =  | .. |
-+----+----+----+----+----+----+
-| .. | +4 | .. | .. | -  | .. |
-+----+----+----+----+----+----+
-| .. | +3 | .. | .. | -  | .. |
-+----+----+----+----+----+----+
-| .. | +4 | .. | .. | -  | .. |
-+----+----+----+----+----+----+
-| .. | .. | +3 | -  | .. | .. |
-+----+----+----+----+----+----+
++----+----+----+----+----+----+----+
+| .. | .. | .. | .. | .. | .. | .. |
++----+----+----+----+----+----+----+
+| .. | +10 | .. | .. | .. | =  | .. |
++----+----+----+----+----+----+----+
+| .. | .. | |  | .. | -  | .. | .. |
++----+----+----+----+----+----+----+
+| .. | .. | .. | .. | .. | .. | .. |
++----+----+----+----+----+----+----+
+| .. | .. | |  | .. | |  | .. | .. |
++----+----+----+----+----+----+----+
+| .. | +10 | .. | .. | .. | +10 | .. |
++----+----+----+----+----+----+----+
+| .. | .. | .. | .. | .. | .. | .. |
++----+----+----+----+----+----+----+
 ```
 
 ### wend
 ```
-+---+---+---+---+---+
-| F | E | # | E | C |
-+---+---+---+---+---+
-| F | E | S | E | C |
-+---+---+---+---+---+
-| O | Y | S | D | U |
-+---+---+---+---+---+
-| C | R | E | M | S |
-+---+---+---+---+---+
-| # | R | E | M | # |
-+---+---+---+---+---+
++---+---+---+---+---+---+
+| S | S | C | I | W | # |
++---+---+---+---+---+---+
+| S | # | T | H | A | T |
++---+---+---+---+---+---+
+| E | C | E | # | R | E |
++---+---+---+---+---+---+
+| R | O | # | O | F | A |
++---+---+---+---+---+---+
+| P | I | F | F | # | L |
++---+---+---+---+---+---+
+| # | C | I | A | L | L |
++---+---+---+---+---+---+
 
 Words:
-  MESS
-  MERRY
-  COFFEE
-  SUCCEED
+  ETHICS
+  PROCESS
+  OFFICIAL
+  WATERFALL
 ```
 
 ### sumbreak
 ```
-+---+---+---+
-| 1 | 2 | 1 |
-+---+---+---+
-| 1 | 2 | 1 |
-+---+---+---+
-| 2 | 2 | 4 |
-+---+---+---+
++----+----+----+
+| 1  | 1  | 16 |
++----+----+----+
+| 1  | *2 | 4  |
++----+----+----+
+| 1  | 2  | 2  |
++----+----+----+
 ```
 <!-- DAILY-GAMES-END -->
