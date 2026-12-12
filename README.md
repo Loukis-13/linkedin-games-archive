@@ -11,148 +11,154 @@ See [`AGENTS.md`](./AGENTS.md) for the full architecture, the CI pipeline, the
 local Telegram-posting cron, conventions, how to use, and how to add a new game.
 
 <!-- DAILY-GAMES-START -->
-## Today's games (2026-12-11)
+## Today's games (2026-12-12)
 
 ### pinpoint
 ```
-  1. Parallel
-  2. Double
-  3. Amusement
-  4. Jurassic
-  5. Walk in the (something easy)
+  1. Sculptor
+  2. Crater
+  3. Telescopium
+  4. Aries
+  5. Ursa Major
 
-  answer: Words that come before "park"!
+  answer: Names of constellations!
 ```
 
 ### crossclimb
 ```
 game      : crossclimb
-number    : 955
-date      : 2026-12-11
+number    : 956
+date      : 2026-12-12
 difficulty: None
 
 Ladder (word : clue, top -> bottom):
-  bill : The top + bottom rows = Two words for a prominent part of a bird's face.
-  bell : Large item in many a church tower
-  tell : Reveal, as a secret
-  teal : Green-blue hue
-  peal : Make a loud, resonant sound, like another answer in this puzzle might
-  peak : The highest point, as of a mountain
-  beak : The top + bottom rows = Two words for a prominent part of a bird's face.
+  spot : The top + bottom rows = A two-word phrase for a sentimental weakness for something. Keep in mind: The first word may be at the bottom.
+  slot : Space in a schedule for an appointment
+  blot : Stain, especially from ink
+  boot : Storage area in the back of a car, called a "trunk" in the US
+  loot : In video games, valuable items that may come in a box
+  loft : Space just under a house's roof
+  soft : The top + bottom rows = A two-word phrase for a sentimental weakness for something. Keep in mind: The first word may be at the bottom.
 ```
 
 ### zip
 ```
-+----+----+----+----+----+----+
-| ..   ..   ..   ..   ..    6 |
-+                             +
-| ..    1   ..    5   ..   .. |
-+                             +
-| ..   ..   ..   ..   ..    3 |
-+                             +
-|  7   ..   ..   ..   ..   .. |
-+                             +
-| ..   ..    4   ..    2   .. |
-+                             +
-|  8   ..   ..   ..   ..   .. |
-+---- ---- ---- ---- ---- ----+
++----+----+----+----+----+----+----+
+| ..   ..   ..   ..   ..   ..   .. |
++               ----               +
+|  8    9   ..   ..   ..   10    7 |
++                                  +
+| ..   ..   .. | ..   ..   ..   .. |
++              +----               +
+| ..    1   ..   ..   ..    6   .. |
++               ----               +
+| ..   ..   ..   .. | ..   ..   .. |
++                   +              +
+|  4    2   ..   ..   ..    3    5 |
++               ----               +
+| ..   ..   ..   ..   ..   ..   .. |
++---- ---- ---- ---- ---- ---- ----+
 ```
 
 ### tango
 ```
 +---+---+---+---+---+---+
-| M | . | . | . | . | . |
-+---+---+-=-+---+---+---+
-| S | M | . | . | . | . |
-+---+---+---+-=-+---+---+
-| . | M | . | . | . | . |
+| . | M | S | . = . | . |
 +---+---+---+---+---+---+
-| . | . | . | M | . | . |
+| M | . | . | . | . | . |
 +---+---+---+---+---+-x-+
-| . | . | S | S | . | . |
-+---+---+---+---+-=-+---+
-| . | . | S | . | . | . |
+| S | . | . | . | . | . |
++---+---+-=-+-x-+---+---+
+| S | . | . | . | . | . |
++---+---+---+---+---+-=-+
+| M | . | . | . | . | . |
++---+---+---+---+---+---+
+| . | . x . | M | S | . |
 +---+---+---+---+---+---+
 ```
 
 ### queens
 ```
-🟥🟥🟥🟥🟧🟧🟨
-🟥🟥🟥🟧🟧🟧🟧
-🟥🟥🟥🟩🟩🟩🟩
-🟥🟥🟦🟦🟩🟩🟪
-🟥🟦🟦🟦🟦🟪🟪
-🟥🟫🟫🟫🟫🟪🟪
-🟥🟥🟫🟫🟪🟪🟪
+🟦🟦🟦🟦🟦🟦🟦🟦
+🟦🟦🟦🟦🟫🟦🟫🟦
+🟦🟦🟧🟦🟫🟫🟫🟦
+🟦🟧🟧🟧🟪🟫🟪🟦
+⬜🟧🟥🟧🟪🟪🟪🟦
+⬜🟥🟥🟥🟨🟪🟨🟦
+⬜🟥🟩🟥🟨🟨🟨🟦
+⬜🟩🟩🟩🟩🟨🟦🟦
 ```
 
 ### minisudoku
 ```
 ┏━━━━━━━━━━━┳━━━━━━━━━━━┓
-┃   │   │   ┃   │ 4 │ 2 ┃
+┃   │   │ 1 ┃   │   │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │   │   ┃ 6 │   │ 5 ┃
+┃   │ 3 │ 4 ┃   │   │   ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃   │   │   ┃   │ 1 │   ┃
+┃ 3 │ 1 │ 2 ┃   │   │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │ 5 │   ┃   │   │   ┃
+┃   │   │   ┃ 3 │ 2 │ 1 ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃ 5 │   │ 2 ┃   │   │   ┃
+┃   │   │   ┃ 5 │ 3 │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃ 3 │ 1 │   ┃   │   │   ┃
+┃   │   │   ┃ 4 │   │   ┃
 ┗━━━━━━━━━━━┻━━━━━━━━━━━┛
 ```
 
 ### patches
 ```
 +----+----+----+----+----+----+----+
-| .. | .. | .. | .. | .. | .. | .. |
+| .. | =  | .. | .. | .. | .. | .. |
 +----+----+----+----+----+----+----+
-| .. | +10 | .. | .. | .. | =  | .. |
+| .. | .. | +2 | .. | .. | .. | .. |
 +----+----+----+----+----+----+----+
-| .. | .. | |  | .. | -  | .. | .. |
+| .. | .. | .. | |  | .. | .. | .. |
 +----+----+----+----+----+----+----+
-| .. | .. | .. | .. | .. | .. | .. |
+| .. | .. | =  | .. | +4 | .. | .. |
 +----+----+----+----+----+----+----+
-| .. | .. | |  | .. | |  | .. | .. |
+| .. | .. | .. | +2 | .. | .. | .. |
 +----+----+----+----+----+----+----+
-| .. | +10 | .. | .. | .. | +10 | .. |
+| .. | .. | .. | .. | -  | .. | .. |
 +----+----+----+----+----+----+----+
-| .. | .. | .. | .. | .. | .. | .. |
+| .. | .. | .. | .. | .. | +14 | .. |
 +----+----+----+----+----+----+----+
 ```
 
 ### wend
 ```
 +---+---+---+---+---+---+
-| S | S | C | I | W | # |
+| S | H | E | # | # | P |
 +---+---+---+---+---+---+
-| S | # | T | H | A | T |
+| R | A | C | N | E | A |
 +---+---+---+---+---+---+
-| E | C | E | # | R | E |
+| # | M | I | D | I | T |
 +---+---+---+---+---+---+
-| R | O | # | O | F | A |
+| R | G | A | K | M | # |
 +---+---+---+---+---+---+
-| P | I | F | F | # | L |
+| A | E | E | N | I | D |
 +---+---+---+---+---+---+
-| # | C | I | A | L | L |
+| M | # | # | R | I | A |
 +---+---+---+---+---+---+
 
 Words:
-  ETHICS
-  PROCESS
-  OFFICIAL
-  WATERFALL
+  KNEE
+  MARSH
+  MIDAIR
+  DIAGRAM
+  PATIENCE
 ```
 
 ### sumbreak
 ```
-+----+----+----+
-| 1  | 1  | 16 |
-+----+----+----+
-| 1  | *2 | 4  |
-+----+----+----+
-| 1  | 2  | 2  |
-+----+----+----+
++----+----+----+----+
+| 1  | 1  | 1  | 1  |
++----+----+----+----+
+| 2  | 1  | 1  | 4  |
++----+----+----+----+
+| 2  | 8  | 16 | 8  |
++----+----+----+----+
+| 2  | 4  | 4  | 8  |
++----+----+----+----+
 ```
 <!-- DAILY-GAMES-END -->
