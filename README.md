@@ -15,13 +15,13 @@ local Telegram-posting cron, conventions, how to use, and how to add a new game.
 
 ### pinpoint
 ```
-  1. Referees
-  2. Marmots
-  3. The wind (through a gap)
-  4. Steam locomotives
-  5. Tea kettles (when boiling)
+  1. Furniture
+  2. Eight
+  3. Advice
+  4. Music
+  5. Cake (it's very easy to do)
 
-  answer: Things that whistle!
+  answer: Words that follow "piece of"!
 ```
 
 ### crossclimb
@@ -32,137 +32,140 @@ date      : 2026-12-13
 difficulty: None
 
 Ladder (word : clue, top -> bottom):
-  tent : The top + bottom rows = An item of camping equipment and something that supports it, or a compound word describing a profitable film that can support smaller projects. Keep in mind: The first word may be at the bottom.
-  rent : Monthly expense for many city dwellers
-  rant : Tirade
-  pant : Breathe quickly, like dogs do with their tongues out
-  pane : Glass in a window frame
-  pale : What a frightened person's face might turn
-  pole : The top + bottom rows = An item of camping equipment and something that supports it, or a compound word describing a profitable film that can support smaller projects. Keep in mind: The first word may be at the bottom.
+  power : The top + bottom rows = A two-word phrase for a type of naturally sourced energy that includes hydroelectricity. Keep in mind: The first word may be at the bottom.
+  lower : Better, as a golf score
+  loser : Harsher word for "runner-up"
+  laser : Beam of focused light
+  lager : Type of beer that's not an ale
+  wager : Bet (whether a noun or a verb)
+  water : The top + bottom rows = A two-word phrase for a type of naturally sourced energy that includes hydroelectricity. Keep in mind: The first word may be at the bottom.
 ```
 
 ### zip
 ```
-+----+----+----+----+----+----+----+
-|  5   ..   ..   ..   ..   ..   .. |
-+          ----           ----     +
-| ..    4   ..   .. | ..    8   .. |
-+                   +              +
-| ..   ..    3 | ..   ..   .. | .. |
-+     ----     +              +    +
-| ..   ..   .. |  9 | ..   ..   .. |
-+              +    +     ----     +
-| .. | ..   ..   .. |  1   ..   .. |
-+    +              +              +
-| ..    2   .. | ..   ..    7   .. |
-+     ----     +     ----          +
-| ..   ..   ..   ..   ..   ..    6 |
-+---- ---- ---- ---- ---- ---- ----+
++----+----+----+----+----+----+----+----+
+| ..    8   ..   .. | ..   ..   10   .. |
++                   +                   +
+| ..    7   ..   .. | ..   ..    9   .. |
++                   +                   +
+| ..   14   ..   ..   ..   ..    2   .. |
++                                       +
+| ..   ..   ..    1   ..   ..   ..   .. |
++          ---- ---- ---- ----          +
+| ..   ..   ..   ..    4   ..   ..   .. |
++                                       +
+| ..    6   ..   ..   ..   ..    3   .. |
++                                       +
+| ..    5   ..   .. | ..   ..   12   .. |
++                   +                   +
+| ..   13   ..   .. | ..   ..   11   .. |
++---- ---- ---- ----+---- ---- ---- ----+
 ```
 
 ### tango
 ```
 +---+---+---+---+---+---+
-| . = . | M | . | . | . |
-+-x-+---+---+---+---+---+
-| . | S | . | . | . | . |
+| S | S | . | . | . | . |
 +---+---+---+---+---+---+
-| M | . | . | . | . | . |
+| S | M | . | . | . | . |
 +---+---+---+---+---+---+
-| . | . | . | . | . | S |
+| . | . | . | . x . | . |
++---+---+-=-+---+---+---+
+| . | . | . | . | . | . |
++---+---+---+---+-=-+---+
+| . | . | . x . | . | . |
 +---+---+---+---+---+---+
-| . | . | . | . | S | . |
-+---+---+---+---+---+-x-+
-| . | . | . | M | . = . |
+| . | . | . | . | . | M |
 +---+---+---+---+---+---+
 ```
 
 ### queens
 ```
-⬜⬜⬜⬜⬜⬜⬜⬜⬜
-🟥🟥🟥🟥🟥🟦🟦🟦⬜
-🟥🟪🟪🟩🟩🟩🟩🟦⬜
-🟥🟪🟨🟨🟨🟨🟩🟩⬜
-🟥🟪🟨🟨⬜⬜⬜⬜⬜
-🟥🟧🟨🟨⬜⬜⬜⬜⬜
-🟥🟧🟨🟨🟨🟨🟫🟫⬜
-🟥🟧🟧🟧🟧🟫🟫⬛⬜
-🟥🟥🟥🟥🟥⬛⬛⬛⬜
+🟥🟥🟥🟥🟥🟥🟥🟥🟥
+🟥🟧🟧🟧🟥🟨🟨🟨🟥
+🟥🟧⬛🟧🟥🟨⬜🟨🟥
+🟥⬛⬛🟧🟥⬜⬜🟨🟥
+🟥🟫🟧🟧🟥⬜🟨🟨🟥
+🟥🟫🟧🟪🟥⬜🟨🟩🟥
+🟥🟫🟪🟪🟥⬜⬜🟩🟥
+🟫🟫🟪🟦🟦🟦🟩🟩🟩
+🟫🟪🟪🟪🟪🟦🟦🟦🟩
 ```
 
 ### minisudoku
 ```
 ┏━━━━━━━━━━━┳━━━━━━━━━━━┓
-┃   │   │ 2 ┃ 1 │   │   ┃
+┃   │ 4 │   ┃   │   │ 1 ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃ 4 │ 3 │   ┃   │   │   ┃
+┃ 6 │   │ 2 ┃   │   │   ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃ 5 │   │   ┃   │   │   ┃
+┃   │ 2 │   ┃   │   │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │   │   ┃   │   │ 2 ┃
+┃   │   │   ┃   │ 3 │   ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃   │   │   ┃   │ 1 │ 3 ┃
+┃   │   │   ┃ 5 │   │ 3 ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │   │ 3 ┃ 5 │   │   ┃
+┃ 4 │   │   ┃   │ 1 │   ┃
 ┗━━━━━━━━━━━┻━━━━━━━━━━━┛
 ```
 
 ### patches
 ```
 +----+----+----+----+----+----+----+----+
-| .. | .. | .. | .. | .. | .. | .. | .. |
+| .. | .. | .. | +4 | -  | .. | .. | .. |
 +----+----+----+----+----+----+----+----+
-| .. | .. | .. | .. | =  | .. | .. | .. |
+| .. | .. | -3 | .. | .. | +6 | .. | .. |
 +----+----+----+----+----+----+----+----+
-| .. | .. | .. | =  | .. | .. | .. | .. |
+| .. | -6 | .. | .. | .. | .. | =  | .. |
 +----+----+----+----+----+----+----+----+
-| .. | .. | +12 | .. | .. | .. | +12 | .. |
+| +  | .. | .. | .. | .. | .. | .. | +  |
 +----+----+----+----+----+----+----+----+
-| .. | |  | .. | .. | .. | |6 | .. | .. |
+| +2 | .. | .. | .. | .. | .. | .. | +2 |
 +----+----+----+----+----+----+----+----+
-| .. | .. | .. | .. | +6 | .. | .. | .. |
+| .. | -  | .. | .. | .. | .. | =  | .. |
 +----+----+----+----+----+----+----+----+
-| .. | .. | .. | +12 | .. | .. | .. | .. |
+| .. | .. | +5 | .. | .. | |  | .. | .. |
 +----+----+----+----+----+----+----+----+
-| .. | .. | .. | .. | .. | .. | .. | .. |
+| .. | .. | .. | -4 | +  | .. | .. | .. |
 +----+----+----+----+----+----+----+----+
 ```
 
 ### wend
 ```
 +---+---+---+---+---+---+---+
-| # | L | I | R | O | G | # |
+| # | # | I | L | O | B | A |
 +---+---+---+---+---+---+---+
-| A | L | # | N | # | H | C |
+| # | # | S | E | N | T | T |
 +---+---+---+---+---+---+---+
-| # | N | G | A | M | I | # |
+| L | E | M | N | O | M | E |
 +---+---+---+---+---+---+---+
-| R | A | U | T | P | A | N |
+| C | A | T | # | P | M | O |
 +---+---+---+---+---+---+---+
-| O | M | # | # | # | E | Z |
+| I | X | S | R | Q | E | C |
 +---+---+---+---+---+---+---+
-| # | A | N | D | R | E | # |
+| F | O | B | O | U | # | # |
 +---+---+---+---+---+---+---+
-| # | # | L | L | I | # | # |
+| E | R | P | T | A | # | # |
 +---+---+---+---+---+---+---+
 
 Words:
-  GORILLA
-  MANDRILL
-  ORANGUTAN
-  CHIMPANZEE
+  PREFIX
+  EQUATOR
+  OBSTACLE
+  COMPONENT
+  METABOLISM
 ```
 
 ### sumbreak
 ```
 +----+----+----+----+
-| 2  | 1  | 16 |    |
+| 1  | 1  | 1  | 1  |
 +----+----+----+----+
-| 1  | *2 | 8  | 16 |
+| 2  | *2 | 64 | 2  |
 +----+----+----+----+
-| 1  | 1  | *2 | 8  |
+| 4  | 4  | *2 | 2  |
 +----+----+----+----+
-|    | 1  | 2  | 2  |
+| 2  | 2  | 1  | 1  |
 +----+----+----+----+
 ```
 <!-- DAILY-GAMES-END -->
