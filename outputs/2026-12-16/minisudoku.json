@@ -7,16 +7,32 @@
   ],
   "cells": [
     [
-      4,
       null,
       null,
       2,
+      3,
       null,
-      5
+      null
+    ],
+    [
+      6,
+      4,
+      null,
+      null,
+      null,
+      1
     ],
     [
       null,
       null,
+      null,
+      null,
+      6,
+      null
+    ],
+    [
+      null,
+      5,
       null,
       null,
       null,
@@ -25,37 +41,21 @@
     [
       3,
       null,
+      null,
+      null,
       1,
-      6,
-      null,
-      null
-    ],
-    [
-      null,
-      null,
-      2,
-      5,
-      null,
-      3
-    ],
-    [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    [
-      5,
-      null,
-      6,
-      null,
-      null,
       4
+    ],
+    [
+      null,
+      null,
+      1,
+      2,
+      null,
+      null
     ]
   ],
-  "number": "491",
-  "title": "Square Up",
+  "number": "492",
+  "title": "Slow Rise",
   "difficulty": null
 }
