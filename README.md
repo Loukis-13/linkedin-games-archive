@@ -11,50 +11,50 @@ See [`AGENTS.md`](./AGENTS.md) for the full architecture, the CI pipeline, the
 local Telegram-posting cron, conventions, how to use, and how to add a new game.
 
 <!-- DAILY-GAMES-START -->
-## Today's games (2026-12-15)
+## Today's games (2026-12-16)
 
 ### pinpoint
 ```
-  1. Harira
-  2. Vichyssoise
-  3. Tom yum
-  4. Minestrone
-  5. Phở (rice noodles + broth + …)
+  1. Azure
+  2. Midnight
+  3. Ultramarine
+  4. Sapphire
+  5. Robin egg (not white but 🪺)
 
-  answer: Types of soup!
+  answer: Shades of blue!
 ```
 
 ### crossclimb
 ```
 game      : crossclimb
-number    : 959
-date      : 2026-12-15
+number    : 960
+date      : 2026-12-16
 difficulty: None
 
 Ladder (word : clue, top -> bottom):
-  flow : The top + bottom rows = Two verbs for how water might exit a faucet, one slow and one fast. Keep in mind: The first word may be at the bottom.
-  glow : ___-in-the-dark (like some luminous paint)
-  grow : Get taller
-  crow : Blackbird that's also a synonym for "brag"
-  crop : Image-editing option that trims the edges
-  drop : Let fall to the ground
-  drip : The top + bottom rows = Two verbs for how water might exit a faucet, one slow and one fast. Keep in mind: The first word may be at the bottom.
+  lean : The top + bottom rows = Two words that can describe someone who is thin.
+  bean : Word following "coffee" or "kidney"
+  bear : "It's more than I can ___!" (overwhelmed phrase)
+  sear : Char to seal in the juices
+  seam : Line on a garment
+  slam : Shut, but certainly not gently
+  slim : The top + bottom rows = Two words that can describe someone who is thin.
 ```
 
 ### zip
 ```
 +----+----+----+----+----+----+
-|  1   ..   ..   ..   ..   .. |
+|  6   ..   ..   ..   ..    7 |
 +                             +
-| ..   ..   10    9   ..   .. |
+| ..   ..   ..   ..   ..   .. |
++               ----          +
+| .. |  5   ..    1 | ..   .. |
++    +              +         +
+| ..   .. |  2   ..    4 | .. |
++         +----          +    +
+| ..   ..   ..   ..   ..   .. |
 +                             +
-| ..    5   ..   ..    8   .. |
-+                             +
-| ..    6   ..   ..    3   .. |
-+                             +
-| ..   ..    7    2   ..   .. |
-+                             +
-| ..   ..   ..   ..   ..    4 |
+|  3   ..   ..   ..   ..    8 |
 +---- ---- ---- ---- ---- ----+
 ```
 
@@ -63,13 +63,13 @@ Ladder (word : clue, top -> bottom):
 +---+---+---+---+---+---+
 | . | . | . | . | . | . |
 +---+---+---+---+---+---+
-| . | M | S | . = . | . |
-+---+---+---+-x-+-x-+---+
-| . | M | M | . = . | . |
+| . | . | . x . | . | . |
 +---+---+---+---+---+---+
-| . | . = . | M | M | . |
-+---+-x-+-=-+---+---+---+
-| . | . x . | M | M | . |
+| . | M | S | S | M | . |
++---+---+---+---+---+---+
+| . | M | . | . | S | . |
++---+---+---+---+---+---+
+| . | S | S | M | S | . |
 +---+---+---+---+---+---+
 | . | . | . | . | . | . |
 +---+---+---+---+---+---+
@@ -77,68 +77,79 @@ Ladder (word : clue, top -> bottom):
 
 ### queens
 ```
-🟥🟥🟥🟥🟧🟧🟧
-🟥🟨🟥🟥🟧🟧🟧
-🟥🟨🟥🟥🟧🟩🟧
-🟥🟦🟦🟦🟧🟩🟧
-🟥🟥🟥🟪🟪🟪🟧
-🟥🟥🟥🟫🟧🟧🟧
-🟥🟥🟥🟫🟧🟧🟧
+🟥⬛⬛⬛🟨🟨🟨🟨
+🟥⬛⬛🟩🟩🟩🟨🟨
+🟥⬛🟩🟩🟦🟩🟨🟨
+🟥🟥🟩🟦🟦🟧🟧🟨
+🟥🟥🟩🟩🟩🟩🟨🟨
+🟫🟥🟩🟩🟩🟩🟨🟨
+🟫🟥🟩🟩🟩🟩🟨🟨
+🟫🟫🟩🟩🟩🟩🟪🟪
 ```
 
 ### minisudoku
 ```
 ┏━━━━━━━━━━━┳━━━━━━━━━━━┓
-┃   │   │   ┃   │   │   ┃
-┃───┼───┼───┃───┼───┼───┃
-┃   │ 1 │ 2 ┃ 3 │ 4 │   ┃
-┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃   │ 2 │ 3 ┃ 4 │ 5 │   ┃
-┃───┼───┼───┃───┼───┼───┃
-┃   │ 4 │ 5 ┃ 6 │ 2 │   ┃
-┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃   │ 5 │ 4 ┃ 1 │ 6 │   ┃
+┃ 4 │   │   ┃ 2 │   │ 5 ┃
 ┃───┼───┼───┃───┼───┼───┃
 ┃   │   │   ┃   │   │   ┃
+┣━━━━━━━━━━━╋━━━━━━━━━━━┫
+┃ 3 │   │ 1 ┃ 6 │   │   ┃
+┃───┼───┼───┃───┼───┼───┃
+┃   │   │ 2 ┃ 5 │   │ 3 ┃
+┣━━━━━━━━━━━╋━━━━━━━━━━━┫
+┃   │   │   ┃   │   │   ┃
+┃───┼───┼───┃───┼───┼───┃
+┃ 5 │   │ 6 ┃   │   │ 4 ┃
 ┗━━━━━━━━━━━┻━━━━━━━━━━━┛
 ```
 
 ### patches
 ```
-(no patches.json for 2026-12-15)
++----+----+----+----+----+----+
+| +2 | .. | .. | .. | .. | .. |
++----+----+----+----+----+----+
+| .. | =  | .. | .. | .. | .. |
++----+----+----+----+----+----+
+| |3 | .. | .. | .. | .. | .. |
++----+----+----+----+----+----+
+| .. | .. | .. | .. | .. | |4 |
++----+----+----+----+----+----+
+| .. | .. | .. | .. | -  | .. |
++----+----+----+----+----+----+
+| .. | .. | .. | .. | .. | +6 |
++----+----+----+----+----+----+
 ```
 
 ### wend
 ```
 +---+---+---+---+---+
-| A | # | # | # | B |
+| B | # | E | # | H |
 +---+---+---+---+---+
-| X | C | L | I | M |
+| L | A | Z | R | C |
 +---+---+---+---+---+
-| L | E | # | A | T |
+| T | O | # | E | T |
 +---+---+---+---+---+
-| U | E | H | C | E |
+| C | R | M | B | A |
 +---+---+---+---+---+
-| C | # | # | # | D |
+| H | # | E | # | M |
 +---+---+---+---+---+
 
 Words:
-  CUE
-  AXLE
-  CLIMB
-  DETACH
+  BLAZE
+  TORCH
+  EMBER
+  MATCH
 ```
 
 ### sumbreak
 ```
-+----+----+----+----+
-| 1  | 1  | 2  | 4  |
-+----+----+----+----+
-| 1  |    | 4  | 4  |
-+----+----+----+----+
-| 1  | 2  |    | 16 |
-+----+----+----+----+
-| 2  | 2  | 8  | 16 |
-+----+----+----+----+
++---+---+---+
+| 2 | 1 | 1 |
++---+---+---+
+| 1 | 1 | 2 |
++---+---+---+
+| 4 | 2 | 2 |
++---+---+---+
 ```
 <!-- DAILY-GAMES-END -->
