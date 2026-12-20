@@ -11,53 +11,53 @@ See [`AGENTS.md`](./AGENTS.md) for the full architecture, the CI pipeline, the
 local Telegram-posting cron, conventions, how to use, and how to add a new game.
 
 <!-- DAILY-GAMES-START -->
-## Today's games (2026-12-19)
+## Today's games (2026-12-20)
 
 ### pinpoint
 ```
-  1. Mark
-  2. Proof
-  3. Fall
-  4. Ski
-  5. Cooler (get a drink and chat)
+  1. Scratch
+  2. Twenty
+  3. Unexpected bargain
+  4. Musical arrangement for a film
+  5. Tally of points as on a test
 
-  answer: Words that come after “water”!
+  answer: Different definitions of “score”!
 ```
 
 ### crossclimb
 ```
 game      : crossclimb
-number    : 963
-date      : 2026-12-19
+number    : 964
+date      : 2026-12-20
 difficulty: None
 
 Ladder (word : clue, top -> bottom):
-  test : The top + bottom rows = A two-word phrase for a legal proceeding that establishes a precedent. Keep in mind: The first word may be at the bottom.
-  best : Adjective for the winner of a competition
-  bust : Statue of the upper part of a person's body
-  bush : Shrub (which has all but one of the letters of "shrub")
-  bash : Really big party, or to hit hard
-  cash : Alternative to a credit or debit card
-  case : The top + bottom rows = A two-word phrase for a legal proceeding that establishes a precedent. Keep in mind: The first word may be at the bottom.
+  candy : The top + bottom rows = A two-word phrase for striped treats often enjoyed around Christmas. Keep in mind: The first word may be at the bottom.
+  handy : Skilled around the house
+  hanky : Cloth you might use to wipe your face, informally
+  hanks : Tom who played Forrest Gump
+  banks : Places with vaults
+  banes : Very bad things; the opposite of "boons"
+  canes : The top + bottom rows = A two-word phrase for striped treats often enjoyed around Christmas. Keep in mind: The first word may be at the bottom.
 ```
 
 ### zip
 ```
 +----+----+----+----+----+----+----+----+
 | ..   ..   ..   ..   ..   ..   ..   .. |
-+     ---- ----           ---- ----     +
-| .. |  1   ..   ..   ..   ..    8 | .. |
-+    +---- ----           ---- ----+    +
-|  3   ..    2   ..   ..    7   ..    4 |
 +                                       +
-| ..    5   ..   .. | ..   ..    6   .. |
-+               ----+----               +
-| ..   ..   ..   .. | ..   ..   ..   .. |
-+     ----          +          ----     +
-| ..   ..   ..   ..   ..   ..   ..   .. |
+| ..    8    7    6   ..   ..    4   .. |
 +                                       +
-| ..   .. | ..   ..   ..   .. | ..   .. |
-+         +---- ---- ---- ----+         +
+| ..    9   ..    5   ..   ..   12   .. |
++                                       +
+| ..   10   ..   ..   ..   ..   18   .. |
++                                       +
+| ..   11   ..   ..   ..   ..   17   .. |
++                                       +
+| ..    1   ..   ..   16   ..   13   .. |
++                                       +
+| ..    3   ..   ..    2   15   14   .. |
++                                       +
 | ..   ..   ..   ..   ..   ..   ..   .. |
 +---- ---- ---- ---- ---- ---- ---- ----+
 ```
@@ -65,107 +65,105 @@ Ladder (word : clue, top -> bottom):
 ### tango
 ```
 +---+---+---+---+---+---+
-| . | . | . | . | . | . |
-+-x-+---+---+---+---+---+
-| . | . = . | . | . | . |
-+---+---+---+---+---+-x-+
-| S | . x . | . = . | . |
+| . | . | . | M | S | M |
 +---+---+---+---+---+---+
-| . | . = . | . x . | S |
+| . | . | . x . | . | M |
++---+---+---+---+---+---+
+| . | M | . | . | . | S |
++---+---+---+---+-x-+---+
+| . | S | . | . | . | . |
 +-x-+---+---+---+---+---+
-| . | . | . | . = . | . |
-+---+---+---+---+---+-=-+
-| . | . | . | . | . | . |
+| . | S | S | M | . | . |
++---+---+---+---+---+---+
+| . | . x . | . | . | . |
 +---+---+---+---+---+---+
 ```
 
 ### queens
 ```
-⬜⬜⬜⬜⬜⬜⬜⬜⬜
-⬜⬜⬜🟪🟪🟪⬜⬜⬜
-⬜🟪🟪🟪🟦🟦🟦🟦⬜
-⬜🟪🟧🟧🟧🟨🟨🟦⬜
-⬜🟫🟧🟥🟥🟥🟨🟦⬜
-⬜🟫🟧🟥🟥🟥🟨🟩⬜
-⬜🟫🟧🟥🟥🟥🟨🟩⬜
-⬜⬛⬛🟥🟥🟥⬛🟩⬜
-⬜⬛⬛⬛⬛⬛⬛⬛⬛
+🟫🟫🟫🟫🟫🟫🟫🟫
+🟫⬛⬛🟩🟩🟩🟩🟫
+🟫🟫⬛🟩🟨🟧🟩🟫
+🟪🟫⬛🟨🟨🟧🟩🟩
+🟪🟫⬛🟨🟧🟧🟦🟩
+🟪🟫⬛🟨🟧🟥🟦🟩
+🟪🟫🟫🟥🟥🟥🟦🟩
+🟪🟪🟪🟪🟪🟦🟦🟩
 ```
 
 ### minisudoku
 ```
 ┏━━━━━━━━━━━┳━━━━━━━━━━━┓
-┃   │   │   ┃   │   │   ┃
+┃   │ 2 │   ┃   │   │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃ 1 │ 2 │   ┃   │   │   ┃
+┃ 1 │   │ 3 ┃   │   │   ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃ 3 │ 4 │ 5 ┃   │   │ 6 ┃
+┃   │ 4 │   ┃   │   │ 2 ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃ 6 │   │   ┃ 4 │ 5 │ 3 ┃
+┃ 5 │   │   ┃   │ 6 │   ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃   │   │   ┃   │ 3 │ 5 ┃
+┃   │   │   ┃ 5 │   │ 3 ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │   │   ┃   │   │   ┃
+┃   │   │   ┃   │ 4 │   ┃
 ┗━━━━━━━━━━━┻━━━━━━━━━━━┛
 ```
 
 ### patches
 ```
-+----+----+----+----+----+----+----+----+
-| .. | +4 | .. | .. | .. | .. | +3 | .. |
-+----+----+----+----+----+----+----+----+
-| .. | |8 | .. | .. | .. | .. | =4 | .. |
-+----+----+----+----+----+----+----+----+
-| .. | .. | .. | .. | .. | .. | .. | .. |
-+----+----+----+----+----+----+----+----+
-| .. | .. | +  | .. | .. | +  | .. | .. |
-+----+----+----+----+----+----+----+----+
-| .. | .. | .. | +4 | +5 | .. | .. | .. |
-+----+----+----+----+----+----+----+----+
-| +3 | .. | .. | .. | .. | .. | .. | +6 |
-+----+----+----+----+----+----+----+----+
-| .. | +4 | .. | .. | .. | .. | +8 | .. |
-+----+----+----+----+----+----+----+----+
-| .. | .. | +3 | .. | .. | +4 | .. | .. |
-+----+----+----+----+----+----+----+----+
++----+----+----+----+----+----+----+
+| .. | .. | .. | -3 | .. | .. | .. |
++----+----+----+----+----+----+----+
+| +2 | .. | =  | .. | .. | .. | .. |
++----+----+----+----+----+----+----+
+| .. | +3 | .. | .. | .. | .. | .. |
++----+----+----+----+----+----+----+
+| +  | .. | +4 | .. | +6 | .. | +  |
++----+----+----+----+----+----+----+
+| .. | .. | .. | .. | .. | +3 | .. |
++----+----+----+----+----+----+----+
+| .. | .. | .. | .. | =  | .. | +2 |
++----+----+----+----+----+----+----+
+| .. | .. | .. | |6 | .. | .. | .. |
++----+----+----+----+----+----+----+
 ```
 
 ### wend
 ```
 +---+---+---+---+---+---+---+
-| # | N | N | E | Q | U | # |
+| A | W | K | C | U | I | T |
 +---+---+---+---+---+---+---+
-| M | A | C | E | P | I | N |
+| R | # | C | R | I | # | O |
 +---+---+---+---+---+---+---+
-| R | R | A | # | I | L | N |
+| D | P | A | B | C | S | U |
 +---+---+---+---+---+---+---+
-| E | E | # | # | # | O | O |
+| R | E | D | E | F | A | N |
 +---+---+---+---+---+---+---+
-| N | N | I | # | U | G | I |
+| I | E | G | H | I | N | C |
 +---+---+---+---+---+---+---+
-| O | I | P | O | E | U | S |
+| O | # | U | D | E | # | I |
 +---+---+---+---+---+---+---+
-| # | P | R | O | T | R | # |
+| D | E | R | I | T | L | A |
 +---+---+---+---+---+---+---+
 
 Words:
-  CAREER
-  OPINION
-  EPILOGUE
-  MANNEQUIN
-  PROTRUSION
+  HEDGE
+  PERIOD
+  ERUDITE
+  BACKWARD
+  FINANCIAL
+  CIRCUITOUS
 ```
 
 ### sumbreak
 ```
-+---+---+---+---+
-| 2 | 1 | 1 |   |
-+---+---+---+---+
-| 1 | 1 | 1 | 1 |
-+---+---+---+---+
-| 2 | 1 | 1 | 1 |
-+---+---+---+---+
-|   | 1 | 1 | 1 |
-+---+---+---+---+
++-----+-----+-----+-----+
+| *2  | 128 | 1   | *4  |
++-----+-----+-----+-----+
+| 16  | 32  | 4   | 4   |
++-----+-----+-----+-----+
+| 2   | 2   | 8   | 4   |
++-----+-----+-----+-----+
+| *4  | 2   | 2   | *2  |
++-----+-----+-----+-----+
 ```
 <!-- DAILY-GAMES-END -->
