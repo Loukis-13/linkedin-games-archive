@@ -11,146 +11,147 @@ See [`AGENTS.md`](./AGENTS.md) for the full architecture, the CI pipeline, the
 local Telegram-posting cron, conventions, how to use, and how to add a new game.
 
 <!-- DAILY-GAMES-START -->
-## Today's games (2026-12-22)
+## Today's games (2026-12-23)
 
 ### pinpoint
 ```
-  1. Bridge
-  2. Rack
-  3. Chalk
-  4. Cue
-  5. Multicolored balls
+  1. Pan
+  2. Nike
+  3. Demeter
+  4. Poseidon
+  5. Zeus
 
-  answer: Things associated with billiards (or pool, snooker, and related games)!
+  answer: Names of Greek gods!
 ```
 
 ### crossclimb
 ```
 game      : crossclimb
-number    : 966
-date      : 2026-12-22
+number    : 967
+date      : 2026-12-23
 difficulty: None
 
 Ladder (word : clue, top -> bottom):
-  fork : The top + bottom rows = Two items commonly used when eating salad.
-  folk : Genre of music steeped in tradition
-  fold : Drop out of a poker hand
-  food : It's consumed at mealtime
-  fool : Tricked person, or a royal jester
-  fowl : Birds, as in the phrase "neither fish nor ___"
-  bowl : The top + bottom rows = Two items commonly used when eating salad.
+  rake : The top + bottom rows = A grassy area where leaves may fall, and a tool often used to collect leaves. Keep in mind: The first word may be at the bottom.
+  bake : Make in an oven, as cookies
+  bare : Without shoes or socks, as feet
+  dare : Alternative to "truth" in a party game
+  darn : Mend a hole in, especially socks
+  dawn : Period when the sun rises
+  lawn : The top + bottom rows = A grassy area where leaves may fall, and a tool often used to collect leaves. Keep in mind: The first word may be at the bottom.
 ```
 
 ### zip
 ```
 +----+----+----+----+----+----+
-| ..   ..   ..   ..   ..   .. |
+| ..   ..   ..    1   ..   .. |
 +                             +
-|  9   ..   .. |  7    8   .. |
-+              +              +
-| ..    2   .. | ..   ..    6 |
-+              +              +
-|  3   ..   .. | ..    4   .. |
-+              +              +
-| ..    1   10 | ..   ..    5 |
-+              +              +
-| ..   ..   ..   ..   ..   .. |
+| ..    4   ..   ..    5   .. |
++                             +
+| ..   ..    3   ..   ..    6 |
++                             +
+|  2   ..   ..    7   ..   .. |
++                             +
+| ..    9   ..   ..   10   .. |
++                             +
+| ..   ..    8   ..   ..   .. |
 +---- ---- ---- ---- ---- ----+
 ```
 
 ### tango
 ```
 +---+---+---+---+---+---+
-| . | . | . | . x . | . |
+| M | S | . | . | . | . |
 +---+---+---+---+---+---+
-| . | . | . x . | . | . |
-+-=-+---+---+---+---+---+
-| . | . | S | S | . | . |
-+---+-=-+---+---+-x-+---+
-| . | . | M | S | . | . |
-+---+---+---+---+---+-x-+
-| . | . | . x . | . | . |
+| . | . = . | . = . | . |
 +---+---+---+---+---+---+
-| . | . x . | . | . | . |
+| . | . | . | . | M | S |
++---+---+---+---+---+---+
+| S | S | . | . | . | . |
++---+---+---+---+---+---+
+| . | . = . | . = . | . |
++---+---+---+---+---+---+
+| . | . | . | . | S | M |
 +---+---+---+---+---+---+
 ```
 
 ### queens
 ```
-🟦🟦🟧🟧🟨🟨🟨
-🟦🟦🟧🟧🟩🟩🟥
-🟦🟦🟧🟧🟩🟩🟥
-🟧🟧🟧🟪🟩🟩🟥
-🟫🟫🟫🟫🟫🟩🟥
-🟫🟫🟫🟫🟫🟩🟩
-🟫🟫🟫🟫🟫🟩🟩
+🟥🟥🟥🟥🟧🟧🟨🟨
+🟥🟥🟥🟧🟧🟩🟨🟨
+🟥🟥🟧🟧🟦🟩🟪🟨
+🟥🟧🟧🟦🟦🟪🟪🟨
+🟧🟧🟦🟦🟪🟪🟫🟨
+🟧⬛⬛🟪🟪🟫🟫🟨
+🟨🟨🟪🟪🟨🟫🟨🟨
+🟨🟨🟨🟨🟨🟨🟨🟨
 ```
 
 ### minisudoku
 ```
 ┏━━━━━━━━━━━┳━━━━━━━━━━━┓
-┃ 1 │ 2 │   ┃   │   │   ┃
+┃   │   │   ┃   │   │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │ 3 │   ┃   │ 2 │ 1 ┃
+┃ 2 │ 4 │ 6 ┃   │   │   ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃ 6 │ 4 │   ┃   │   │ 2 ┃
+┃ 4 │   │ 2 ┃   │   │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃ 2 │   │   ┃   │ 1 │ 4 ┃
+┃   │   │   ┃ 2 │   │ 1 ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃ 3 │ 1 │   ┃   │ 4 │   ┃
+┃   │   │   ┃ 4 │ 1 │ 5 ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │   │   ┃   │ 5 │ 3 ┃
+┃   │   │   ┃   │   │   ┃
 ┗━━━━━━━━━━━┻━━━━━━━━━━━┛
 ```
 
 ### patches
 ```
 +----+----+----+----+----+----+
-| -2 | .. | -3 | .. | .. | +5 |
+| .. | .. | .. | +4 | .. | .. |
 +----+----+----+----+----+----+
-| .. | .. | .. | -4 | .. | .. |
+| .. | .. | .. | .. | +5 | .. |
 +----+----+----+----+----+----+
-| .. | .. | .. | .. | .. | .. |
+| .. | .. | .. | .. | .. | +  |
 +----+----+----+----+----+----+
-| .. | .. | .. | .. | .. | .. |
+| +6 | .. | .. | .. | .. | .. |
 +----+----+----+----+----+----+
-| .. | .. | -  | .. | .. | .. |
+| .. | +12 | .. | .. | .. | .. |
 +----+----+----+----+----+----+
-| +  | .. | .. | -  | .. | -  |
+| .. | .. | +  | .. | .. | .. |
 +----+----+----+----+----+----+
 ```
 
 ### wend
 ```
 +---+---+---+---+---+
-| # | P | Y | T | # |
+| O | N | U | R | # |
 +---+---+---+---+---+
-| # | E | B | A | # |
+| D | N | U | T | U |
 +---+---+---+---+---+
-| Y | Y | M | Y | Y |
+| L | L | # | R | R |
 +---+---+---+---+---+
-| R | S | # | E | I |
+| A | E | D | I | E |
 +---+---+---+---+---+
-| E | T | # | L | D |
+| # | Y | D | L | E |
 +---+---+---+---+---+
 
 Words:
-  BAY
-  TYPE
-  YIELD
-  MYSTERY
+  UNDO
+  ALLEY
+  RIDDLE
+  NURTURE
 ```
 
 ### sumbreak
 ```
-+---+---+---+---+
-| 1 | 1 | 1 | 2 |
-+---+---+---+---+
-| 1 |   | 2 | 2 |
-+---+---+---+---+
-| 1 | 4 | 8 | 4 |
-+---+---+---+---+
-| 1 | 1 | 1 | 2 |
-+---+---+---+---+
++---+---+---+
+| 1 | 1 | 1 |
++---+---+---+
+| 1 | 2 | 4 |
++---+---+---+
+| 1 | 8 | 4 |
++---+---+---+
+| 1 | 4 | 4 |
++---+---+---+
 ```
 <!-- DAILY-GAMES-END -->

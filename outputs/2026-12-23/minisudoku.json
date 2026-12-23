@@ -1,0 +1,61 @@
+{
+  "game": "minisudoku",
+  "date": "2026-12-23",
+  "grid_size": [
+    6,
+    6
+  ],
+  "cells": [
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      2,
+      4,
+      6,
+      null,
+      null,
+      null
+    ],
+    [
+      4,
+      null,
+      2,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      2,
+      null,
+      1
+    ],
+    [
+      null,
+      null,
+      null,
+      4,
+      1,
+      5
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  ],
+  "number": "499",
+  "title": "Even Up",
+  "difficulty": null
+}
