@@ -11,159 +11,161 @@ See [`AGENTS.md`](./AGENTS.md) for the full architecture, the CI pipeline, the
 local Telegram-posting cron, conventions, how to use, and how to add a new game.
 
 <!-- DAILY-GAMES-START -->
-## Today's games (2026-12-26)
+## Today's games (2026-12-27)
 
 ### pinpoint
 ```
-  1. Month: September
-  2. Day: Wednesday
-  3. Planet: Venus
-  4. Country: Zimbabwe
-  5. Element: Zirconium (after Zinc)
+  1. Stripe
+  2. Prevent
+  3. Measure (in music)
+  4. Unit of atmospheric pressure
+  5. Place that serves drinks
 
-  answer: Last alphabetically in their group!
+  answer: Different definitions of “bar”!
 ```
 
 ### crossclimb
 ```
 game      : crossclimb
-number    : 970
-date      : 2026-12-26
+number    : 971
+date      : 2026-12-27
 difficulty: None
 
 Ladder (word : clue, top -> bottom):
-  worm : The top + bottom rows = Two animals that tunnel into the earth.
-  warm : Not cold, but not quite hot
-  farm : Place where crops are grown
-  fare : Cost of an Uber or bus ride
-  mare : Mature horse
-  male : Like a stallion, but unlike the other horse mentioned in this puzzle
-  mole : The top + bottom rows = Two animals that tunnel into the earth.
+  bulb : The top + bottom rows = A light source in a home, and the object within it that lights up. Keep in mind: The first word may be at the bottom.
+  bull : Horned animal that may charge at a red cape
+  pull : Word on a door that opens towards you
+  pulp : Stringy stuff in some fruit juice
+  pump : Device used to put air or fuel in something
+  lump : ___ sum (single payment)
+  lamp : The top + bottom rows = A light source in a home, and the object within it that lights up. Keep in mind: The first word may be at the bottom.
 ```
 
 ### zip
 ```
-+----+----+----+----+----+----+----+
-| ..   ..   ..   ..   ..   ..   .. |
-+                                  +
-| ..   10   ..   ..   ..    9   .. |
-+                                  +
-| ..   ..    1   ..   ..   ..    2 |
-+                                  +
-| ..   ..    7   ..    4   ..   .. |
-+                                  +
-|  6   ..   ..   ..    5   ..   .. |
-+                                  +
-| ..    8   ..   ..   ..    3   .. |
-+                                  +
-| ..   ..   ..   ..   ..   ..   .. |
-+---- ---- ---- ---- ---- ---- ----+
++----+----+----+----+----+----+----+----+
+| ..   ..   ..   ..   ..   ..   ..   .. |
++                    ---- ---- ----     +
+| ..   15   16    5   ..   ..   .. | .. |
++                                  +    +
+| ..    9   ..    6   .. | .. | .. | .. |
++                        +    +    +    +
+| ..    8    7    4   ..   ..   .. | .. |
++                                  +    +
+| .. | ..   ..   ..   12   13   14   .. |
++    +                                  +
+| .. | .. | .. | ..   11   ..   10   .. |
++    +    +    +                        +
+| .. | ..   ..   ..    3    2    1   .. |
++    +---- ---- ----                    +
+| ..   ..   ..   ..   ..   ..   ..   .. |
++---- ---- ---- ---- ---- ---- ---- ----+
 ```
 
 ### tango
 ```
 +---+---+---+---+---+---+
-| M | . | . | . | . x . |
-+---+-x-+---+---+---+-=-+
-| . x . | . | . | . | . |
+| . x . | S | . | . | . |
++-x-+---+---+-=-+---+---+
+| . | M | . x . | . | . |
 +---+---+---+---+---+---+
 | . | . | . | . | . | . |
 +---+---+---+---+---+---+
 | . | . | . | . | . | . |
 +---+---+---+---+---+---+
-| . | . | . | . | . = . |
-+-x-+---+---+---+-=-+---+
-| . = . | . | . | . | S |
+| . | . | . x . | S | . |
++---+---+-x-+---+---+-=-+
+| . | . | . | S | . = . |
 +---+---+---+---+---+---+
 ```
 
 ### queens
 ```
-🟦🟦🟦🟦🟦🟪🟫🟫🟫
-🟦🟧🟥🟥🟦🟪🟪🟫🟫
-🟦🟧🟥🟥🟦🟪🟪🟪🟫
-🟦🟧🟧🟧🟦🟪🟪🟪🟪
-🟦🟦🟦🟦🟦🟦🟦🟦🟦
-⬛⬛⬛⬜🟦🟩🟨🟨🟦
-⬛⬜⬜⬜🟦🟩🟩🟨🟦
-⬛⬜⬛⬜🟦🟨🟨🟨🟦
-⬛⬛⬛⬛🟦🟦🟦🟦🟦
+⬛⬛⬛⬛⬛⬛⬛⬛⬛
+⬛⬛⬛🟥🟥🟪⬛⬛⬛
+⬛⬛🟥🟥🟪🟪🟪⬛⬛
+⬛🟥🟥🟥🟧🟧🟪🟪⬛
+⬛🟥🟥🟥🟧🟨🟨🟨⬜
+⬛🟥🟫🟧🟧🟨🟨🟨⬜
+⬛⬛🟫🟫🟩🟩🟩⬜⬜
+⬛🟦🟦🟫🟩🟩⬜⬜🟦
+⬛🟦🟦🟦🟦🟦🟦🟦🟦
 ```
 
 ### minisudoku
 ```
 ┏━━━━━━━━━━━┳━━━━━━━━━━━┓
-┃ 1 │   │ 2 ┃ 3 │   │   ┃
+┃   │   │   ┃   │   │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃ 6 │   │   ┃   │   │ 1 ┃
+┃   │   │ 1 ┃ 2 │ 3 │   ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃   │   │   ┃   │   │ 3 ┃
+┃   │ 4 │   ┃   │   │ 5 ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃ 5 │   │   ┃   │   │   ┃
+┃ 5 │   │   ┃   │ 6 │   ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃ 4 │   │   ┃   │   │ 2 ┃
+┃   │ 3 │ 2 ┃ 5 │   │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │   │ 1 ┃ 4 │   │ 6 ┃
+┃   │   │   ┃   │   │   ┃
 ┗━━━━━━━━━━━┻━━━━━━━━━━━┛
 ```
 
 ### patches
 ```
 +----+----+----+----+----+----+----+----+
-| |6 | .. | .. | .. | .. | .. | .. | |6 |
+| =  | .. | .. | .. | .. | .. | .. | .. |
 +----+----+----+----+----+----+----+----+
-| .. | .. | -  | .. | .. | +4 | .. | .. |
+| .. | .. | .. | .. | =  | =  | .. | .. |
 +----+----+----+----+----+----+----+----+
-| .. | .. | +2 | .. | .. | -  | .. | .. |
+| .. | .. | .. | .. | =  | =  | .. | .. |
 +----+----+----+----+----+----+----+----+
-| .. | .. | +  | .. | +3 | +  | .. | .. |
+| .. | .. | .. | .. | .. | .. | .. | .. |
 +----+----+----+----+----+----+----+----+
-| .. | .. | +  | +2 | .. | +  | .. | .. |
+| .. | .. | .. | .. | .. | .. | .. | .. |
 +----+----+----+----+----+----+----+----+
-| .. | .. | -  | .. | .. | +3 | .. | .. |
+| .. | .. | =  | -  | .. | .. | .. | .. |
 +----+----+----+----+----+----+----+----+
-| .. | .. | +2 | .. | .. | -  | .. | .. |
+| .. | .. | -  | -  | .. | .. | .. | .. |
 +----+----+----+----+----+----+----+----+
-| |6 | .. | .. | .. | .. | .. | .. | -6 |
+| .. | .. | .. | .. | .. | .. | .. | |  |
 +----+----+----+----+----+----+----+----+
 ```
 
 ### wend
 ```
 +---+---+---+---+---+---+---+
-| E | C | S | E | R | # | # |
+| E | L | D | A | B | M | E |
 +---+---+---+---+---+---+---+
-| N | O | R | I | C | D | O |
+| I | C | N | # | D | O | N |
 +---+---+---+---+---+---+---+
-| T | # | # | G | I | L | C |
+| T | H | A | # | B | U | M |
 +---+---+---+---+---+---+---+
-| I | L | I | # | N | A | T |
+| C | # | # | # | # | # | B |
 +---+---+---+---+---+---+---+
-| W | A | G | H | # | # | R |
+| E | L | C | # | D | E | L |
 +---+---+---+---+---+---+---+
-| T | C | O | T | E | N | I |
+| O | I | E | # | A | B | S |
 +---+---+---+---+---+---+---+
-| # | # | U | S | T | I | C |
+| N | L | E | D | N | E | E |
 +---+---+---+---+---+---+---+
 
 Words:
-  ORIGINAL
-  CRESCENT
-  DOCTRINE
-  ACOUSTIC
-  TWILIGHT
+  HANDLE
+  ABDOMEN
+  ECLECTIC
+  DANDELION
+  BUMBLEBEES
 ```
 
 ### sumbreak
 ```
-+----+----+----+
-| 1  | 3  | 3  |
-+----+----+----+
-| +2 | 3  | +2 |
-+----+----+----+
-| 1  | 2  | 3  |
-+----+----+----+
-| 1  | +2 | 3  |
-+----+----+----+
++----+----+----+----+
+| 5  | 6  | *2 |    |
++----+----+----+----+
+| 5  | *2 | 3  | *2 |
++----+----+----+----+
+| +2 | 3  | +2 | 1  |
++----+----+----+----+
+|    | +2 | 1  | 1  |
++----+----+----+----+
 ```
 <!-- DAILY-GAMES-END -->
