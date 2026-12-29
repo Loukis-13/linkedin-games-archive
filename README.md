@@ -11,149 +11,145 @@ See [`AGENTS.md`](./AGENTS.md) for the full architecture, the CI pipeline, the
 local Telegram-posting cron, conventions, how to use, and how to add a new game.
 
 <!-- DAILY-GAMES-START -->
-## Today's games (2026-12-28)
+## Today's games (2026-12-29)
 
 ### pinpoint
 ```
-  1. Mystery
-  2. Fantasy
-  3. Drama
-  4. Biography
-  5. Science Fiction
+  1. Shoulder
+  2. Ramp
+  3. Median
+  4. Rumble strip
+  5. Guardrail
 
-  answer: Common book (and other media) genres!
+  answer: Parts of a road!
 ```
 
 ### crossclimb
 ```
 game      : crossclimb
-number    : 972
-date      : 2026-12-28
+number    : 973
+date      : 2026-12-29
 difficulty: None
 
 Ladder (word : clue, top -> bottom):
-  shut : The top + bottom rows = A two-word phrase meaning to safely turn off a computer. Keep in mind: The first word may be at the bottom.
-  shot : Opportunity, or an attempt at goal
-  soot : Residue found in chimneys
-  soon : Imminently
-  moon : Celestial body that may be "full" or "new"
-  mown : Trimmed, as grass
-  down : The top + bottom rows = A two-word phrase meaning to safely turn off a computer. Keep in mind: The first word may be at the bottom.
+  step : The top + bottom rows = A compound word for a single unit that a fitness tracker may track. Keep in mind: The first word may be at the bottom.
+  stop : "Don't do that!"
+  slop : Food in a pig trough
+  slot : Place for a coin in a vending machine
+  blot : Stain that ink frequently causes
+  boot : Shoe that's good for walking in snow or mud
+  foot : The top + bottom rows = A compound word for a single unit that a fitness tracker may track. Keep in mind: The first word may be at the bottom.
 ```
 
 ### zip
 ```
-+----+----+----+----+----+----+----+
-| ..   ..   ..   ..   ..   ..   .. |
-+     ----                ----     +
-| .. | ..   ..    9   ..   .. | .. |
-+    +                        +    +
-| .. |  3   ..    2   ..    8 | .. |
-+    +                        +    +
-| .. |  6   ..    1   ..   11 | .. |
-+    +                        +    +
-| .. |  5   ..    7   ..   10 | .. |
-+    +                        +    +
-| .. | ..   ..    4   ..   .. | .. |
-+    +----                ----+    +
-| ..   ..   ..   ..   ..   ..   .. |
-+---- ---- ---- ---- ---- ---- ----+
++----+----+----+----+----+----+
+| ..   ..    6   ..   ..   .. |
++                             +
+| ..    1   10    7   ..   .. |
++                             +
+| ..   ..    9   ..   ..   .. |
++                             +
+| ..   ..   ..    2   ..   .. |
++                             +
+| ..   ..    5    3    8   .. |
++                             +
+| ..   ..   ..    4   ..   .. |
++---- ---- ---- ---- ---- ----+
 ```
 
 ### tango
 ```
 +---+---+---+---+---+---+
-| . | . | M | . | . | . |
-+---+---+---+-x-+---+---+
+| . | . | . | . | . | M |
++---+---+---+-=-+---+---+
+| . | . | . | . | S | . |
++---+---+-=-+---+---+-=-+
+| . | . | . | S | . | . |
++---+-x-+---+---+-=-+---+
 | . | . | S | . | . | . |
-+---+---+---+-x-+---+---+
-| M | S | S | . x . x . |
-+---+---+---+---+---+---+
-| . x . x . | M | S | S |
++-=-+---+---+-x-+---+---+
+| . | M | . | . | . | . |
 +---+---+-x-+---+---+---+
-| . | . | . | S | . | . |
-+---+---+-x-+---+---+---+
-| . | . | . | S | . | . |
+| M | . | . | . | . | . |
 +---+---+---+---+---+---+
 ```
 
 ### queens
 ```
-🟦🟦🟦🟦🟦🟦🟦🟦
-🟦🟥🟥🟦🟦🟦🟨🟦
-🟦🟥🟦🟦🟧🟦🟨🟨
-🟦🟦🟦🟧🟧🟦🟦🟦
-🟦🟦🟫🟦🟦🟦🟦🟦
-🟦🟦🟫🟫🟦🟦🟩🟦
-⬛🟦🟦🟪🟪🟦🟩🟩
-⬛⬛🟦🟦🟪🟦🟦🟦
+🟥🟥🟪🟪🟫🟫🟫
+🟥🟥🟥🟪🟩🟩🟫
+🟥🟨🟨🟪🟦🟩🟫
+🟥🟥🟨🟪🟧🟩🟫
+🟧🟥🟨🟧🟧🟩🟫
+🟧🟥🟨🟧🟧🟧🟫
+🟧🟧🟧🟧🟧🟧🟧
 ```
 
 ### minisudoku
 ```
 ┏━━━━━━━━━━━┳━━━━━━━━━━━┓
-┃ 1 │   │   ┃   │   │ 2 ┃
+┃   │   │   ┃ 1 │   │ 5 ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃ 2 │   │   ┃ 5 │   │ 3 ┃
+┃   │ 1 │ 2 ┃   │   │   ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃ 3 │   │   ┃ 2 │   │ 4 ┃
+┃   │ 4 │ 3 ┃   │   │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃ 4 │   │ 6 ┃   │   │ 5 ┃
+┃   │   │   ┃ 2 │ 3 │   ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃ 5 │   │ 3 ┃   │   │ 6 ┃
+┃   │   │   ┃ 5 │ 4 │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃ 6 │   │   ┃   │   │ 1 ┃
+┃ 4 │   │ 6 ┃   │   │   ┃
 ┗━━━━━━━━━━━┻━━━━━━━━━━━┛
 ```
 
 ### patches
 ```
 +----+----+----+----+----+----+
-| +2 | .. | +4 | .. | .. | .. |
+| .. | +2 | .. | +2 | .. | .. |
 +----+----+----+----+----+----+
-| .. | .. | .. | .. | .. | .. |
+| .. | |  | .. | -  | .. | .. |
 +----+----+----+----+----+----+
-| +8 | .. | +4 | .. | .. | .. |
+| .. | .. | |2 | .. | .. | .. |
 +----+----+----+----+----+----+
-| .. | .. | .. | |4 | .. | |6 |
+| .. | .. | .. | |4 | .. | .. |
 +----+----+----+----+----+----+
-| .. | .. | .. | .. | .. | .. |
+| .. | .. | -  | .. | |  | .. |
 +----+----+----+----+----+----+
-| .. | .. | .. | -4 | .. | =4 |
+| .. | .. | +3 | .. | +2 | .. |
 +----+----+----+----+----+----+
 ```
 
 ### wend
 ```
 +---+---+---+---+---+
-| S | O | P | E | L |
+| I | D | R | A | T |
 +---+---+---+---+---+
-| T | # | # | # | F |
+| A | # | G | # | I |
 +---+---+---+---+---+
-| N | A | # | Z | T |
+| G | R | A | G | N |
 +---+---+---+---+---+
-| E | # | # | # | R |
+| N | # | M | # | P |
 +---+---+---+---+---+
-| R | A | Q | U | A |
+| R | E | T | T | A |
 +---+---+---+---+---+
 
 Words:
-  ELF
-  POST
-  ARENA
-  QUARTZ
+  DIAGRAM
+  GRATING
+  PATTERN
 ```
 
 ### sumbreak
 ```
-+---+---+---+
-| 1 | 1 |   |
-+---+---+---+
-| 1 | 2 | 2 |
-+---+---+---+
-| 1 | 4 | 2 |
-+---+---+---+
-|   | 1 | 1 |
-+---+---+---+
++----+----+----+----+
+| 1  | 1  | 2  | 2  |
++----+----+----+----+
+| 2  | 4  | 2  | 2  |
++----+----+----+----+
+| 32 | 4  | 2  | 2  |
++----+----+----+----+
+| 4  | 2  | 1  | 1  |
++----+----+----+----+
 ```
 <!-- DAILY-GAMES-END -->
