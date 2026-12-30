@@ -11,145 +11,146 @@ See [`AGENTS.md`](./AGENTS.md) for the full architecture, the CI pipeline, the
 local Telegram-posting cron, conventions, how to use, and how to add a new game.
 
 <!-- DAILY-GAMES-START -->
-## Today's games (2026-12-29)
+## Today's games (2026-12-30)
 
 ### pinpoint
 ```
-  1. Shoulder
-  2. Ramp
-  3. Median
-  4. Rumble strip
-  5. Guardrail
+  1. Breakfast
+  2. Club
+  3. Cucumber
+  4. Ice cream
+  5. Grilled cheese
 
-  answer: Parts of a road!
+  answer: Words that come before “sandwich”!
 ```
 
 ### crossclimb
 ```
 game      : crossclimb
-number    : 973
-date      : 2026-12-29
+number    : 974
+date      : 2026-12-30
 difficulty: None
 
 Ladder (word : clue, top -> bottom):
-  step : The top + bottom rows = A compound word for a single unit that a fitness tracker may track. Keep in mind: The first word may be at the bottom.
-  stop : "Don't do that!"
-  slop : Food in a pig trough
-  slot : Place for a coin in a vending machine
-  blot : Stain that ink frequently causes
-  boot : Shoe that's good for walking in snow or mud
-  foot : The top + bottom rows = A compound word for a single unit that a fitness tracker may track. Keep in mind: The first word may be at the bottom.
+  gold : The top + bottom rows = A two-word phrase for an award for a job well done; it may be metaphorical or a shiny sticker. Keep in mind: The first word may be at the bottom.
+  told : Relayed information to
+  toad : Amphibian known for its leathery, bumpy skin
+  road : Place for a moving car
+  roar : Ferocious sound from the king of the jungle
+  soar : Go sky-high
+  star : The top + bottom rows = A two-word phrase for an award for a job well done; it may be metaphorical or a shiny sticker. Keep in mind: The first word may be at the bottom.
 ```
 
 ### zip
 ```
 +----+----+----+----+----+----+
-| ..   ..    6   ..   ..   .. |
+| ..    6   ..   ..   ..   .. |
 +                             +
-| ..    1   10    7   ..   .. |
+| ..   ..    3   ..    2   .. |
 +                             +
-| ..   ..    9   ..   ..   .. |
-+                             +
-| ..   ..   ..    2   ..   .. |
-+                             +
-| ..   ..    5    3    8   .. |
+| ..   ..    1   ..   ..   .. |
 +                             +
 | ..   ..   ..    4   ..   .. |
++                             +
+| ..    8   ..    7   ..   .. |
++                             +
+| ..   ..   ..   ..    5   .. |
 +---- ---- ---- ---- ---- ----+
 ```
 
 ### tango
 ```
 +---+---+---+---+---+---+
-| . | . | . | . | . | M |
-+---+---+---+-=-+---+---+
-| . | . | . | . | S | . |
-+---+---+-=-+---+---+-=-+
-| . | . | . | S | . | . |
-+---+-x-+---+---+-=-+---+
-| . | . | S | . | . | . |
-+-=-+---+---+-x-+---+---+
-| . | M | . | . | . | . |
-+---+---+-x-+---+---+---+
-| M | . | . | . | . | . |
+| M | . | . | . | M | . |
++---+---+---+---+---+---+
+| . | M | . x . | . | M |
++---+---+---+---+---+---+
+| M | . | . | . | S | . |
++---+---+---+---+---+---+
+| . | S | . | . | . | M |
++---+---+---+---+---+---+
+| S | . | . x . | S | . |
++---+---+---+---+---+---+
+| . | M | . | . | . | S |
 +---+---+---+---+---+---+
 ```
 
 ### queens
 ```
-🟥🟥🟪🟪🟫🟫🟫
-🟥🟥🟥🟪🟩🟩🟫
-🟥🟨🟨🟪🟦🟩🟫
-🟥🟥🟨🟪🟧🟩🟫
-🟧🟥🟨🟧🟧🟩🟫
-🟧🟥🟨🟧🟧🟧🟫
-🟧🟧🟧🟧🟧🟧🟧
+🟥🟥🟧🟧🟧🟨🟨
+🟥🟩🟧🟧🟧🟩🟨
+🟥🟩🟦🟩🟪🟩🟨
+🟥🟩🟦🟩🟪🟩🟨
+🟨🟩🟩🟩🟩🟩🟨
+🟨🟫🟫🟫🟫🟫🟨
+🟨🟨🟨🟨🟨🟨🟨
 ```
 
 ### minisudoku
 ```
 ┏━━━━━━━━━━━┳━━━━━━━━━━━┓
-┃   │   │   ┃ 1 │   │ 5 ┃
+┃   │   │   ┃   │   │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │ 1 │ 2 ┃   │   │   ┃
+┃   │ 1 │ 2 ┃ 3 │ 4 │   ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃   │ 4 │ 3 ┃   │   │   ┃
+┃   │ 3 │   ┃   │ 5 │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │   │   ┃ 2 │ 3 │   ┃
+┃   │ 5 │   ┃   │ 6 │   ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃   │   │   ┃ 5 │ 4 │   ┃
+┃   │ 4 │ 3 ┃ 2 │ 1 │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃ 4 │   │ 6 ┃   │   │   ┃
+┃   │   │   ┃   │   │   ┃
 ┗━━━━━━━━━━━┻━━━━━━━━━━━┛
 ```
 
 ### patches
 ```
-+----+----+----+----+----+----+
-| .. | +2 | .. | +2 | .. | .. |
-+----+----+----+----+----+----+
-| .. | |  | .. | -  | .. | .. |
-+----+----+----+----+----+----+
-| .. | .. | |2 | .. | .. | .. |
-+----+----+----+----+----+----+
-| .. | .. | .. | |4 | .. | .. |
-+----+----+----+----+----+----+
-| .. | .. | -  | .. | |  | .. |
-+----+----+----+----+----+----+
-| .. | .. | +3 | .. | +2 | .. |
-+----+----+----+----+----+----+
++----+----+----+----+----+----+----+
+| .. | .. | -3 | .. | .. | -4 | .. |
++----+----+----+----+----+----+----+
+| .. | -2 | .. | .. | -5 | .. | .. |
++----+----+----+----+----+----+----+
+| -2 | .. | .. | -6 | .. | .. | .. |
++----+----+----+----+----+----+----+
+| .. | .. | .. | .. | .. | .. | .. |
++----+----+----+----+----+----+----+
+| .. | .. | .. | |3 | .. | .. | |5 |
++----+----+----+----+----+----+----+
+| .. | .. | |5 | .. | .. | |3 | .. |
++----+----+----+----+----+----+----+
+| .. | |8 | .. | .. | |3 | .. | .. |
++----+----+----+----+----+----+----+
 ```
 
 ### wend
 ```
 +---+---+---+---+---+
-| I | D | R | A | T |
+| I | R | R | A | T |
 +---+---+---+---+---+
-| A | # | G | # | I |
+| V | E | E | A | S |
 +---+---+---+---+---+
-| G | R | A | G | N |
+| # | V | V | V | # |
 +---+---+---+---+---+
-| N | # | M | # | P |
+| U | A | L | O | V |
 +---+---+---+---+---+
-| R | E | T | T | A |
+| L | T | # | I | N |
 +---+---+---+---+---+
 
 Words:
-  DIAGRAM
-  GRATING
-  PATTERN
+  VAST
+  VAULT
+  ARRIVE
+  INVOLVE
 ```
 
 ### sumbreak
 ```
-+----+----+----+----+
-| 1  | 1  | 2  | 2  |
-+----+----+----+----+
-| 2  | 4  | 2  | 2  |
-+----+----+----+----+
-| 32 | 4  | 2  | 2  |
-+----+----+----+----+
-| 4  | 2  | 1  | 1  |
-+----+----+----+----+
++----+----+----+
+| 1  | 1  | 1  |
++----+----+----+
+| 1  | 1  | 1  |
++----+----+----+
+| +1 | 3  | +2 |
++----+----+----+
 ```
 <!-- DAILY-GAMES-END -->

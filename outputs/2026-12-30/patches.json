@@ -1,0 +1,84 @@
+{
+  "game": "patches",
+  "number": 288,
+  "date": "2026-12-30",
+  "grid_size": [
+    7,
+    7
+  ],
+  "clues": [
+    {
+      "x": 2,
+      "y": 0,
+      "type": "H_rect",
+      "size": 3
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "type": "H_rect",
+      "size": 4
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "type": "H_rect",
+      "size": 2
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "type": "H_rect",
+      "size": 5
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "type": "H_rect",
+      "size": 2
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "type": "H_rect",
+      "size": 6
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "type": "V_rect",
+      "size": 3
+    },
+    {
+      "x": 6,
+      "y": 4,
+      "type": "V_rect",
+      "size": 5
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "type": "V_rect",
+      "size": 5
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "type": "V_rect",
+      "size": 3
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "type": "V_rect",
+      "size": 8
+    },
+    {
+      "x": 4,
+      "y": 6,
+      "type": "V_rect",
+      "size": 3
+    }
+  ],
+  "difficulty": null
+}
