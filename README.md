@@ -11,136 +11,142 @@ See [`AGENTS.md`](./AGENTS.md) for the full architecture, the CI pipeline, the
 local Telegram-posting cron, conventions, how to use, and how to add a new game.
 
 <!-- DAILY-GAMES-START -->
-## Today's games (2026-12-30)
+## Today's games (2026-12-31)
 
 ### pinpoint
 ```
-  1. Breakfast
-  2. Club
-  3. Cucumber
-  4. Ice cream
-  5. Grilled cheese
+  1. Ball
+  2. New Year’s Eve party
+  3. Water balloon
+  4. Paper airplane
+  5. A stick (when playing fetch)
 
-  answer: Words that come before “sandwich”!
+  answer: Things you can throw!
 ```
 
 ### crossclimb
 ```
 game      : crossclimb
-number    : 974
-date      : 2026-12-30
+number    : 975
+date      : 2026-12-31
 difficulty: None
 
 Ladder (word : clue, top -> bottom):
-  gold : The top + bottom rows = A two-word phrase for an award for a job well done; it may be metaphorical or a shiny sticker. Keep in mind: The first word may be at the bottom.
-  told : Relayed information to
-  toad : Amphibian known for its leathery, bumpy skin
-  road : Place for a moving car
-  roar : Ferocious sound from the king of the jungle
-  soar : Go sky-high
-  star : The top + bottom rows = A two-word phrase for an award for a job well done; it may be metaphorical or a shiny sticker. Keep in mind: The first word may be at the bottom.
+  nail : The top + bottom rows = A small piece of hardware, and where you should hit it, either literally or metaphorically. Keep in mind: The first word may be at the bottom.
+  tail : A happy dog wags it
+  tall : Like skyscrapers
+  tell : William who shot an apple off his son's head, in legend
+  teal : Color similar to aquamarine
+  heal : Fade away, as a cut in the skin
+  head : The top + bottom rows = A small piece of hardware, and where you should hit it, either literally or metaphorically. Keep in mind: The first word may be at the bottom.
 ```
 
 ### zip
 ```
 +----+----+----+----+----+----+
-| ..    6   ..   ..   ..   .. |
+| ..   ..    1    2    6   .. |
 +                             +
-| ..   ..    3   ..    2   .. |
-+                             +
-| ..   ..    1   ..   ..   .. |
-+                             +
-| ..   ..   ..    4   ..   .. |
-+                             +
-| ..    8   ..    7   ..   .. |
-+                             +
+| ..    3   ..   ..   ..   .. |
++          ----               +
+| .. | ..   ..   .. | ..   .. |
++    +              +         +
+| ..   .. | ..   ..   .. | .. |
++         +     ----     +    +
 | ..   ..   ..   ..    5   .. |
++                             +
+| ..    4    8    7   ..   .. |
 +---- ---- ---- ---- ---- ----+
 ```
 
 ### tango
 ```
 +---+---+---+---+---+---+
-| M | . | . | . | M | . |
+| . | M | S | . | . | . |
++-x-+---+---+---+---+---+
+| . | . | . | . | . | . |
 +---+---+---+---+---+---+
-| . | M | . x . | . | M |
+| . | . | . | S | M | . |
++-=-+---+---+---+---+-x-+
+| . | M | M | . | . | . |
 +---+---+---+---+---+---+
-| M | . | . | . | S | . |
-+---+---+---+---+---+---+
-| . | S | . | . | . | M |
-+---+---+---+---+---+---+
-| S | . | . x . | S | . |
-+---+---+---+---+---+---+
-| . | M | . | . | . | S |
+| . | . | . | . | . | . |
++---+---+---+---+---+-=-+
+| . | . | . | M | S | . |
 +---+---+---+---+---+---+
 ```
 
 ### queens
 ```
-🟥🟥🟧🟧🟧🟨🟨
-🟥🟩🟧🟧🟧🟩🟨
-🟥🟩🟦🟩🟪🟩🟨
-🟥🟩🟦🟩🟪🟩🟨
-🟨🟩🟩🟩🟩🟩🟨
-🟨🟫🟫🟫🟫🟫🟨
-🟨🟨🟨🟨🟨🟨🟨
+⬛⬛⬛⬛⬛⬛🟫🟫
+⬛⬛🟦🟦🟦🟩🟫🟫
+⬛🟦🟦🟧🟦🟩🟪🟫
+⬛🟦🟥🟧🟨🟩🟪🟫
+⬛🟦🟥🟧🟨🟦🟪🟫
+⬛🟦🟥🟦🟨🟦🟦🟫
+⬛🟦🟦🟦🟦🟦🟫🟫
+⬛⬛🟫🟫🟫🟫🟫🟫
 ```
 
 ### minisudoku
 ```
 ┏━━━━━━━━━━━┳━━━━━━━━━━━┓
-┃   │   │   ┃   │   │   ┃
+┃   │ 1 │ 3 ┃   │   │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │ 1 │ 2 ┃ 3 │ 4 │   ┃
+┃ 5 │ 4 │   ┃   │   │   ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃   │ 3 │   ┃   │ 5 │   ┃
+┃ 6 │   │ 2 ┃   │   │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │ 5 │   ┃   │ 6 │   ┃
+┃   │   │   ┃ 2 │   │ 6 ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃   │ 4 │ 3 ┃ 2 │ 1 │   ┃
+┃   │   │   ┃   │ 3 │ 1 ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │   │   ┃   │   │   ┃
+┃   │   │   ┃ 5 │ 4 │   ┃
 ┗━━━━━━━━━━━┻━━━━━━━━━━━┛
 ```
 
 ### patches
 ```
-+----+----+----+----+----+----+----+
-| .. | .. | -3 | .. | .. | -4 | .. |
-+----+----+----+----+----+----+----+
-| .. | -2 | .. | .. | -5 | .. | .. |
-+----+----+----+----+----+----+----+
-| -2 | .. | .. | -6 | .. | .. | .. |
-+----+----+----+----+----+----+----+
-| .. | .. | .. | .. | .. | .. | .. |
-+----+----+----+----+----+----+----+
-| .. | .. | .. | |3 | .. | .. | |5 |
-+----+----+----+----+----+----+----+
-| .. | .. | |5 | .. | .. | |3 | .. |
-+----+----+----+----+----+----+----+
-| .. | |8 | .. | .. | |3 | .. | .. |
-+----+----+----+----+----+----+----+
++----+----+----+----+----+----+----+----+
+| +5 | .. | .. | .. | .. | .. | .. | -5 |
++----+----+----+----+----+----+----+----+
+| .. | .. | +4 | |  | +4 | .. | .. | .. |
++----+----+----+----+----+----+----+----+
+| .. | .. | +  | .. | .. | .. | .. | .. |
++----+----+----+----+----+----+----+----+
+| .. | .. | +  | |  | .. | +  | .. | .. |
++----+----+----+----+----+----+----+----+
+| .. | .. | +  | .. | |  | +  | .. | .. |
++----+----+----+----+----+----+----+----+
+| .. | .. | .. | .. | .. | +  | .. | .. |
++----+----+----+----+----+----+----+----+
+| .. | .. | .. | +4 | |  | +4 | .. | .. |
++----+----+----+----+----+----+----+----+
+| =4 | .. | .. | .. | .. | .. | .. | +4 |
++----+----+----+----+----+----+----+----+
 ```
 
 ### wend
 ```
-+---+---+---+---+---+
-| I | R | R | A | T |
-+---+---+---+---+---+
-| V | E | E | A | S |
-+---+---+---+---+---+
-| # | V | V | V | # |
-+---+---+---+---+---+
-| U | A | L | O | V |
-+---+---+---+---+---+
-| L | T | # | I | N |
-+---+---+---+---+---+
++---+---+---+---+---+---+
+| C | A | N | C | A | N |
++---+---+---+---+---+---+
+| E | B | # | # | E | T |
++---+---+---+---+---+---+
+| P | A | # | # | E | S |
++---+---+---+---+---+---+
+| N | R | # | # | N | C |
++---+---+---+---+---+---+
+| A | C | A | N | N | A |
++---+---+---+---+---+---+
+| C | L | E | V | A | S |
++---+---+---+---+---+---+
 
 Words:
-  VAST
-  VAULT
-  ARRIVE
-  INVOLVE
+  SCAN
+  PECAN
+  CANVAS
+  CANTEEN
+  BARNACLE
 ```
 
 ### sumbreak
@@ -148,9 +154,9 @@ Words:
 +----+----+----+
 | 1  | 1  | 1  |
 +----+----+----+
-| 1  | 1  | 1  |
+| +1 | 3  | +1 |
 +----+----+----+
-| +1 | 3  | +2 |
+| 2  | +2 | 12 |
 +----+----+----+
 ```
 <!-- DAILY-GAMES-END -->
