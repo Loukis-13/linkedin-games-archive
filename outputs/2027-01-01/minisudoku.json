@@ -1,0 +1,61 @@
+{
+  "game": "minisudoku",
+  "date": "2027-01-01",
+  "grid_size": [
+    6,
+    6
+  ],
+  "cells": [
+    [
+      null,
+      null,
+      1,
+      null,
+      3,
+      null
+    ],
+    [
+      4,
+      null,
+      2,
+      null,
+      1,
+      null
+    ],
+    [
+      1,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      1
+    ],
+    [
+      null,
+      1,
+      null,
+      3,
+      null,
+      4
+    ],
+    [
+      null,
+      6,
+      null,
+      1,
+      null,
+      null
+    ]
+  ],
+  "number": "508",
+  "title": "Ones 4 All",
+  "difficulty": "Hard"
+}
