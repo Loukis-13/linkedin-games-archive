@@ -1,0 +1,61 @@
+{
+  "game": "minisudoku",
+  "date": "2027-01-02",
+  "grid_size": [
+    6,
+    6
+  ],
+  "cells": [
+    [
+      1,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      2,
+      3,
+      4,
+      null,
+      null
+    ],
+    [
+      null,
+      4,
+      null,
+      5,
+      null,
+      null
+    ],
+    [
+      null,
+      3,
+      5,
+      2,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      5,
+      4
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      3,
+      null
+    ]
+  ],
+  "number": "509",
+  "title": "Skyrocket",
+  "difficulty": "Hard"
+}

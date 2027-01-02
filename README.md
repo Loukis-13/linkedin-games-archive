@@ -11,154 +11,159 @@ See [`AGENTS.md`](./AGENTS.md) for the full architecture, the CI pipeline, the
 local Telegram-posting cron, conventions, how to use, and how to add a new game.
 
 <!-- DAILY-GAMES-START -->
-## Today's games (2027-01-01)
+## Today's games (2027-01-02)
 
 ### pinpoint
 ```
-  1. Aid
-  2. Impression
-  3. Class
-  4. Floor
-  5. -Name basis (very familiar with)
+  1. A connected path of dots
+  2. A direct glance
+  3. Being somewhere familiar
+  4. A quick tap with a finger
+  5. A four-to-six digit PIN
 
-  answer: Words that come after “first”!
+  answer: Ways to unlock a smartphone!
 ```
 
 ### crossclimb
 ```
 game      : crossclimb
-number    : 976
-date      : 2027-01-01
+number    : 977
+date      : 2027-01-02
 difficulty: None
 
 Ladder (word : clue, top -> bottom):
-  fine : The top + bottom rows = A hyphenated word meaning to make small adjustments to something. Keep in mind: The first word may be at the bottom.
-  five : Number of clues in the first part of a Crossclimb puzzle
-  dive : Enter a swimming pool head-first
-  dove : Bird that's the opposite of a hawk regarding war
-  done : "There, all finished!"
-  dune : Frank Herbert sci-fi novel recently adapted into films starring Timothée Chalamet
-  tune : The top + bottom rows = A hyphenated word meaning to make small adjustments to something. Keep in mind: The first word may be at the bottom.
+  hard : The top + bottom rows = A two-word phrase for an aggressive form of advertising, or a proposal that people are likely to resist. Keep in mind: The first word may be at the bottom.
+  hare : Rabbit's relative
+  hale : In good health, or a homophone of solid precipitation
+  bale : Tight bundle on a farm
+  ball : Word at the end of the names of many sports
+  bell : ___ curve (normal distribution in statistics)
+  sell : The top + bottom rows = A two-word phrase for an aggressive form of advertising, or a proposal that people are likely to resist. Keep in mind: The first word may be at the bottom.
 ```
 
 ### zip
 ```
 +----+----+----+----+----+----+----+
-| ..   ..   ..   ..   ..   ..    9 |
-+                                  +
 | ..   ..   ..   ..   ..   ..   .. |
 +                                  +
-|  8   ..    2   ..   ..    4   .. |
+| ..    7   ..    6   ..    1   .. |
 +                                  +
-| ..   ..   ..    1   ..   ..   .. |
+| ..   ..    8   ..    4   ..   .. |
 +                                  +
-| ..    7   ..   ..    3   ..    6 |
+| ..    5   ..    3   ..    2   .. |
++                                  +
+| ..   ..    9   ..   10   ..   .. |
++                                  +
+| ..   13   ..   12   ..   11   .. |
 +                                  +
 | ..   ..   ..   ..   ..   ..   .. |
-+                                  +
-|  5   ..   ..   ..   ..   ..   .. |
 +---- ---- ---- ---- ---- ---- ----+
 ```
 
 ### tango
 ```
 +---+---+---+---+---+---+
-| S | S | M | . | . | . |
+| . | . | . | . | . | M |
++---+-x-+---+---+---+---+
+| . | . | . | . | . | S |
 +---+---+---+---+---+---+
-| S | M | M | . | . | . |
+| . | M | . | . | M | . |
++-x-+---+---+---+---+-x-+
+| . | S | . | . | M | . |
 +---+---+---+---+---+---+
-| M | . | . | . | . | . |
-+---+---+---+---+---+-x-+
-| M | . | . | . | . | . |
-+---+---+---+---+---+---+
-| . | . | . | . | . | . |
-+---+---+---+-x-+-x-+-=-+
-| . | . | . | . | . | . |
+| S | . | . | . | . | . |
++---+---+---+---+-x-+---+
+| S | . | . | . | . | . |
 +---+---+---+---+---+---+
 ```
 
 ### queens
 ```
-⬛⬛⬛⬛⬛⬛⬛⬛⬛
-⬛🟥🟥⬜⬛🟨🟧🟧⬛
-⬛🟥⬜⬜⬛🟨🟨🟧⬛
-⬛🟥⬜⬛⬛⬛🟨🟧⬛
-⬛🟥⬜🟪🟪🟪🟩🟧🟦
-🟦🟥⬜🟫🟫🟫🟩🟧🟦
-🟦🟥⬜⬜🟫🟩🟩🟧🟦
-🟦🟥🟥⬜🟦🟩🟧🟧🟦
-🟦🟦🟦🟦🟦🟦🟦🟦🟦
+🟥🟥🟥🟥🟧🟧🟨🟨🟨
+🟥🟪🟪🟥🟧🟧🟩🟨🟨
+🟥🟪🟪🟥🟩🟩🟩🟩🟨
+🟥🟥🟥🟥🟩🟩🟩🟩🟩
+🟦🟦🟦🟫🟫🟩🟩🟩🟩
+🟦🟦🟦🟫🟫⬛⬛🟩🟩
+🟦🟦🟦🟩🟩⬛⬛🟩🟩
+⬜🟩🟩🟩🟩🟩🟩🟩🟩
+⬜⬜🟩🟩🟩🟩🟩🟩🟩
 ```
 
 ### minisudoku
 ```
 ┏━━━━━━━━━━━┳━━━━━━━━━━━┓
-┃   │   │ 1 ┃   │ 3 │   ┃
-┃───┼───┼───┃───┼───┼───┃
-┃ 4 │   │ 2 ┃   │ 1 │   ┃
-┣━━━━━━━━━━━╋━━━━━━━━━━━┫
 ┃ 1 │   │   ┃   │   │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │   │   ┃   │   │ 1 ┃
+┃   │ 2 │ 3 ┃ 4 │   │   ┃
 ┣━━━━━━━━━━━╋━━━━━━━━━━━┫
-┃   │ 1 │   ┃ 3 │   │ 4 ┃
+┃   │ 4 │   ┃ 5 │   │   ┃
 ┃───┼───┼───┃───┼───┼───┃
-┃   │ 6 │   ┃ 1 │   │   ┃
+┃   │ 3 │ 5 ┃ 2 │   │   ┃
+┣━━━━━━━━━━━╋━━━━━━━━━━━┫
+┃   │   │   ┃   │ 5 │ 4 ┃
+┃───┼───┼───┃───┼───┼───┃
+┃   │   │   ┃   │ 3 │   ┃
 ┗━━━━━━━━━━━┻━━━━━━━━━━━┛
 ```
 
 ### patches
 ```
-+----+----+----+----+----+----+----+
-| .. | .. | .. | .. | .. | .. | .. |
-+----+----+----+----+----+----+----+
-| .. | .. | .. | .. | .. | +14 | .. |
-+----+----+----+----+----+----+----+
-| .. | -  | .. | .. | =  | .. | .. |
-+----+----+----+----+----+----+----+
-| +2 | .. | .. | .. | .. | .. | |  |
-+----+----+----+----+----+----+----+
-| .. | .. | +3 | .. | .. | +12 | .. |
-+----+----+----+----+----+----+----+
-| .. | -  | .. | .. | .. | .. | .. |
-+----+----+----+----+----+----+----+
-| .. | .. | .. | .. | .. | .. | .. |
-+----+----+----+----+----+----+----+
++----+----+----+----+----+----+----+----+
+| .. | .. | .. | .. | .. | .. | .. | .. |
++----+----+----+----+----+----+----+----+
+| .. | +12 | .. | .. | .. | .. | =  | .. |
++----+----+----+----+----+----+----+----+
+| .. | .. | +3 | .. | .. | =9 | .. | .. |
++----+----+----+----+----+----+----+----+
+| .. | .. | .. | +  | |  | .. | .. | .. |
++----+----+----+----+----+----+----+----+
+| .. | .. | .. | |  | +  | .. | .. | .. |
++----+----+----+----+----+----+----+----+
+| .. | .. | |5 | .. | .. | +3 | .. | .. |
++----+----+----+----+----+----+----+----+
+| .. | +  | .. | .. | .. | .. | +8 | .. |
++----+----+----+----+----+----+----+----+
+| .. | .. | .. | .. | .. | .. | .. | .. |
++----+----+----+----+----+----+----+----+
 ```
 
 ### wend
 ```
-+---+---+---+---+---+---+
-| # | N | E | W | # | # |
-+---+---+---+---+---+---+
-| # | Y | E | A | R | # |
-+---+---+---+---+---+---+
-| P | M | D | E | I | P |
-+---+---+---+---+---+---+
-| H | M | O | S | L | P |
-+---+---+---+---+---+---+
-| # | R | U | S | E | # |
-+---+---+---+---+---+---+
-| # | O | N | E | # | # |
-+---+---+---+---+---+---+
++---+---+---+---+---+---+---+
+| # | # | E | S | B | O | # |
++---+---+---+---+---+---+---+
+| # | V | R | I | T | # | O |
++---+---+---+---+---+---+---+
+| B | A | N | O | A | T | B |
++---+---+---+---+---+---+---+
+| L | E | A | L | U | O | M |
++---+---+---+---+---+---+---+
+| A | N | A | M | Q | J | U |
++---+---+---+---+---+---+---+
+| C | # | T | E | R | Y | # |
++---+---+---+---+---+---+---+
+| # | C | A | G | O | # | # |
++---+---+---+---+---+---+---+
 
 Words:
-  NYMPH
-  RIPPLE
-  SEAWEED
-  ENORMOUS
+  JUMBO
+  ALMANAC
+  CATEGORY
+  QUOTATION
+  OBSERVABLE
 ```
 
 ### sumbreak
 ```
-+---+---+---+---+
-| 1 | 1 | 1 | 1 |
-+---+---+---+---+
-| 2 | 8 | 2 | 2 |
-+---+---+---+---+
-| 2 | 1 | 2 | 2 |
-+---+---+---+---+
-| 2 | 1 | 2 | 2 |
-+---+---+---+---+
++----+----+----+
+| 1  | 1  | +1 |
++----+----+----+
+| +2 | 3  | 3  |
++----+----+----+
+| 2  | 2  | +1 |
++----+----+----+
+| +2 | 7  | 7  |
++----+----+----+
 ```
 <!-- DAILY-GAMES-END -->
